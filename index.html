@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f3d30">
+<title>Nick Sulewsky — Defense Tech Portfolio</title>
+<meta name="claude:search" content="A personal portfolio site for a U.S. Army First Sergeant and former special operations JTAC moving into defense technology roles. It shows case studies of an ATAK counter-drone reporting plugin, and a belt-carried net launcher concept, plus a full web resume. Deep green tactical-map look with a route diagram of the plugin's data path.">
+<meta name="description" content="U.S. Army First Sergeant and former special operations JTAC transitioning into defense technology. Founder of Terminal Applied Solutions Group, LLC (TASG). Case studies in ATAK counter-UAS software (Terminal Link) and a prototype-ready counter-drone net concept (SNARE).">
+<meta property="og:title" content="Nick Sulewsky — Defense Tech Portfolio">
+<meta property="og:description" content="Army First Sergeant and special operations JTAC turning operator problems into tested defense prototypes.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nsulewsky1.github.io/">
+<meta property="og:image" content="https://nsulewsky1.github.io/headshot.jpg">
+<meta property="og:image:alt" content="Nick Sulewsky">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://nsulewsky1.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0c1411);
+  --ink:light-dark(#111a16,#e6eee8);
+  --mut:light-dark(#4b5b53,#a3b4aa);
+  --line:light-dark(#dce5df,#24342c);
+  --panel:light-dark(#f2f6f3,#121d18);
+  --g:light-dark(#0f3d30,#0a2b22);
+  --lime:#d8f0c2;
+  --red:#e0352b;
+  --blue:light-dark(#1f6fd6,#5c9cf0);
+  --tlc:light-dark(#0f3d30,#3b8a6e);
+  --acc:light-dark(#17694f,#7cc4a3);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+
+/* Hero */
+.hero{background:repeating-radial-gradient(circle at 88% 16%,transparent 0 26px,rgba(216,240,194,.06) 26px 27px),repeating-radial-gradient(circle at 6% 112%,transparent 0 34px,rgba(216,240,194,.045) 34px 35px),var(--g);color:var(--lime)}
+.nav{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;justify-content:space-between;margin-bottom:clamp(20px,3vw,36px)}
+.nav b{font-family:"Inter Tight",sans-serif;font-size:17px;color:#fff}
+.nav nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+.nav a{text-decoration:none;font-weight:500;padding:10px 0;color:var(--lime)}
+.nav a:hover,.nav a:focus-visible{color:#fff;text-decoration:underline}
+.nav a.cta{border:1px solid rgba(216,240,194,.6);border-radius:8px;padding:8px 14px;color:#fff}
+.nav a.cta:hover,.nav a.cta:focus-visible{background:var(--lime);color:#0f3d30;text-decoration:none}
+.hero h1{font-size:clamp(36px,5vw,56px);color:#fff;font-weight:800}
+.lede{font-size:clamp(17px,1.8vw,20px);max-width:42em;margin:14px 0 0;color:var(--lime)}
+.lede a{text-decoration:underline;text-underline-offset:3px}
+.lede a:hover,.lede a:focus-visible{color:#fff}
+.facts{display:flex;flex-wrap:wrap;gap:8px 10px;margin:20px 0 0;padding:0;list-style:none}
+.facts li{border:1px solid rgba(216,240,194,.35);border-radius:999px;padding:5px 12px;font-size:14px;white-space:nowrap}
+.fig{position:relative;height:220px;margin-top:clamp(20px,3vw,32px);border-top:1px solid rgba(216,240,194,.25)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font-family:Inter,sans-serif}
+.cap{font-size:14px;margin:10px 0 0;max-width:62em;color:var(--lime);opacity:.9}
+
+/* Projects */
+.proj{border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.tag{display:inline-block;font-size:14px;font-weight:600;color:var(--acc);margin-bottom:10px}
+.proj h2{font-size:clamp(28px,3.2vw,40px)}
+.proj p{max-width:38em}
+.proj h3{font-size:19px;margin:26px 0 8px}
+.proj ul.pts{padding-left:20px;margin:0}
+.proj ul.pts li{margin:6px 0}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin:24px 0 0}
+.nums div{background:var(--panel);border-radius:10px;padding:14px 16px}
+.nums b{display:block;font:800 clamp(28px,3.4vw,38px)/1 "Inter Tight",sans-serif;color:var(--g)}
+:root[data-theme=dark] .nums b{color:var(--lime)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .nums b{color:var(--lime)}}
+.nums span{font-size:14px;color:var(--mut)}
+.status{margin:24px 0 0;padding:14px 16px;border-left:4px solid var(--acc);background:var(--panel);border-radius:0 10px 10px 0;font-size:15px}
+.status b{color:var(--acc)}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:4px;border-radius:2px;background:var(--tlc)}
+.tl li{position:relative;padding:0 0 22px 38px}
+.tl li::before{content:"";position:absolute;left:0;top:4px;width:22px;height:22px;border-radius:50%;background:var(--bg);border:4px solid var(--tlc)}
+.tl li.hit::before{background:var(--red);border-color:var(--red);border-radius:3px;transform:rotate(45deg) scale(.85)}
+.tl li.next::before{border-style:dashed;background:transparent}
+.tl time{display:block;font-size:14px;font-weight:600;color:var(--mut);white-space:nowrap}
+.tl strong{display:block;font-family:"Inter Tight",sans-serif;font-size:18px;margin:2px 0 2px}
+.tl span{font-size:15px;color:var(--mut)}
+
+/* Resume */
+.cv h2{font-size:clamp(28px,3.2vw,40px)}
+.cvgrid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);margin-top:28px}
+.job{padding:18px 0;border-top:1px solid var(--line)}
+.job:first-child{border-top:0;padding-top:0}
+.jh{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px}
+.jh h3{font-size:19px}
+.jh time{font-size:14px;color:var(--mut);white-space:nowrap}
+.org{font-size:15px;color:var(--mut);margin:4px 0 6px}
+.job ul,.side ul{padding-left:20px;margin:0}
+.job li,.side li{margin:5px 0}
+.job a,.org a{text-decoration:underline;text-underline-offset:2px}
+.side h3{font-size:19px;margin:0 0 8px}
+.side section{background:var(--panel);border-radius:10px;padding:18px 20px;margin-bottom:14px}
+.summary{max-width:46em;font-size:17px;margin:12px 0 0}
+
+/* Footer */
+.foot{background:var(--g);color:var(--lime)}
+.foot h2{font-size:clamp(32px,4vw,46px);color:#fff}
+.foot .row{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:18px;font-size:17px}
+.foot a{color:#fff}
+.foot a.mail{display:inline-block;margin-top:20px;padding:12px 20px;border-radius:8px;background:var(--lime);color:#0f3d30;font-weight:600;text-decoration:none}
+.foot a.mail:hover,.foot a.mail:focus-visible{background:#fff}
+.foot small{display:block;margin-top:28px;font-size:13px;opacity:.85;max-width:60em}
+
+@media(min-width:861px){.tl{position:sticky;top:24px}}
+@media(max-width:860px){
+  .grid,.cvgrid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+  .fig{height:430px}
+}
+@media print{.hero,.foot{background:#fff!important;color:#111!important}.hero h1,.foot h2,.nav b,.cap,.lede,.facts li{color:#111!important}.fig,.nav nav,.foot a.mail{display:none}.band{padding-block:18px}.proj,.cv{break-inside:auto}.job{break-inside:avoid}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+.why{border-bottom:1px solid var(--line)}
+.why h2{font-size:clamp(28px,3.2vw,40px)}
+.wg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,3vw,36px);margin-top:24px}
+.wg h3{font-size:20px;margin:0 0 6px;padding-top:12px;border-top:4px solid var(--acc)}
+.wg p{margin:0;font-size:16px;color:var(--mut)}
+.tg{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.tg a.btn{display:inline-block;margin-top:14px;padding:11px 18px;border-radius:8px;background:var(--g);color:#fff;text-decoration:none;font-weight:600}
+@media(max-width:860px){.tg{grid-template-columns:minmax(0,1fr)}}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(24px,4vw,56px);align-items:center}
+.photo{width:clamp(150px,17vw,210px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;border:4px solid var(--lime);box-shadow:0 0 0 8px rgba(216,240,194,.12)}
+.seek{margin:16px 0 0;font-size:16px;color:#fff}
+.seek b{color:var(--lime);font-weight:600}
+.meta{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 16px;margin:18px 0 0;padding:16px 18px;background:var(--panel);border-radius:10px;font-size:16px}
+.meta dt{font-weight:700;color:var(--acc)}
+.meta dd{margin:0}
+/* Phones (Android and iPhone) */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+a,button{-webkit-tap-highlight-color:rgba(216,240,194,.25)}
+@media(max-width:1000px){.wg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){
+  .wg{grid-template-columns:minmax(0,1fr);gap:22px}
+  .intro{grid-template-columns:minmax(0,1fr)}
+  .photo{order:-1;width:112px}
+  .nav{flex-direction:column;align-items:flex-start;gap:6px}
+  .nav nav{gap:2px 16px;align-items:center}
+  .nav a{font-size:15px}
+  .nav a.cta{padding:6px 12px}
+  .facts li{font-size:13px}
+  .meta{grid-template-columns:minmax(0,1fr);gap:2px}
+  .meta dd{margin-bottom:8px}
+  .nums{grid-template-columns:minmax(0,1fr);gap:8px}
+  .nums div{display:flex;align-items:center;gap:14px;padding:12px 14px}
+  .nums b{min-width:3.3em;font-size:30px}
+  .jh{flex-direction:column}
+  .foot .row{flex-direction:column;gap:8px}
+  .foot a.mail{display:block;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="wrap">
+    <div class="nav"><b>Nick Sulewsky</b><nav><a href="#terminal-link">Terminal Link</a><a href="#snare">SNARE</a><a href="#resume">Resume</a><a class="cta" href="#contact">Contact</a></nav></div>
+    <div class="intro"><div>
+    <h1>I turn field problems into tested, working tools.</h1>
+    <p class="lede">Former special operations JTAC and Army First Sergeant with 15+ years running programs and leading teams in joint fires. I'm not a software engineer. Off duty, I founded <a href="https://tasgdefense.com" target="_blank" rel="noopener">TASG</a>, where I design the product, direct AI tools to build it, and test it until it holds up.</p>
+    <p class="seek"><b>Looking for:</b> Mission Manager, Product Manager and Technical Program Manager roles in defense tech</p>
+    <ul class="facts"><li>Active TS/SCI</li><li>Transitioning summer 2027</li><li>Remote or relocation</li><li>MBA, Post University (summer 2027)</li></ul>
+    </div><img class="photo" src="headshot.jpg" width="210" height="210" alt="Nick Sulewsky"></div>
+    <div class="fig" id="route" role="img" aria-label="Terminal Link data path: a handheld counter-drone device reports to an Android phone running ATAK, which sends a Cursor-on-Target hostile drone report through a TAK Server to WinTAK on a second computer."><svg id="rs"></svg></div>
+    <p class="cap">Terminal Link bench demo, September 2026: a trigger press (simulated with a Bluetooth game controller) became a hostile-drone marker on a second computer running WinTAK, with no typing by the operator. TASG work is done off duty in a private capacity; views are my own and do not represent the U.S. Army or DoD.</p>
+  </div>
+</header>
+
+<section class="band why">
+  <div class="wrap">
+    <h2>What I bring</h2>
+    <div class="wg">
+      <div><h3>I've been the user</h3><p>I controlled live close air support as a special operations JTAC. I write requirements from the operator's seat, because I've sat in it.</p></div>
+      <div><h3>I use AI as leverage</h3><p>I don't write code; I define what to build, direct AI tools to build it, and debug on real hardware. That took Terminal Link from an idea to a working ATAK plugin in months, and I've taught 120 officers and NCOs to use AI the same way.</p></div>
+      <div><h3>I prove what I claim</h3><p>Because AI writes the code, I demand evidence: 434 automated checks, formal model checking that caught five design bugs, and a 98% mutation score on safety-critical code.</p></div>
+      <div><h3>I run programs</h3><p>Managed the 3rd Special Forces Group JTAC program (zero-deficiency SOCOM review), run operations for 85 cadre and up to 500 officers, and closed out $40M+ in equipment with zero losses. Active TS/SCI.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band proj" id="terminal-link">
+  <div class="wrap grid">
+    <div>
+      <span class="tag">Case study · Tactical software</span>
+      <h2>Terminal Link: from an operational gap to a debugged ATAK-CIV plugin</h2>
+      <dl class="meta"><dt>Outcome</dt><dd>A debugged ATAK plugin, demonstrated across two computers and packaged as a sale-ready asset, backed by 434 passing checks.</dd><dt>My role</dt><dd>Product owner and builder. I wrote the requirements, directed the AI tools, tested on my own hardware and packaged the release, with no engineering team.</dd></dl>
+      <p>When a soldier uses a handheld counter-drone device in contact, nothing reaches the tactical map unless someone stops to type a report. Terminal Link is an ATAK plugin that turns each use into an automatic Cursor-on-Target (CoT) hostile-drone report the whole network can see. I spent months taking it from an idea to a debugged plugin running in ATAK-CIV. The goal was a sale-ready software asset: proven on the civilian ATAK SDK and packaged so a buying company can take it through the TAK Product Center's signing process for military ATAK.</p>
+      <h3>What I did</h3>
+      <ul class="pts">
+        <li>Wrote the requirements from the operator's seat: the report happens with no typing in contact, and the plugin never arms, aims or fires anything.</li>
+        <li>Directed Claude, ChatGPT, Gemini and Grok through 40+ release candidates, then built, installed and debugged each one on my own Android phone.</li>
+        <li>Had the send logic and device message ordering model-checked with TLA+. It found five design bugs the tests had missed, including a way radio silence could be broken and a duplicate send. Each was fixed and re-checked clean.</li>
+        <li>Proved the tests actually catch failures: a 98% mutation score on the safety-critical code across two mutation tools, plus deliberate failure injection.</li>
+        <li>Packaged it for transfer: source, build steps and evidence a buyer's engineers can rebuild and submit for TAK Product Center signing without depending on me.</li>
+        <li>Kept an evidence package a buyer's engineers can audit: every number generated from captured logs, every claim labeled as executed or only declared, static analysis (SpotBugs, FindSecBugs, Error Prone, NullAway) with every finding triaged, a secret scan and a software bill of materials.</li>
+      </ul>
+      <h3>Key decisions</h3>
+      <ul class="pts">
+        <li><b>Automatic, not typed.</b> The device's use generates the report, because soldiers in contact won't stop to type one.</li>
+        <li><b>No fire authority.</b> There are no arm, aim or fire functions. The operator works the device by hand, and the plugin only reports.</li>
+        <li><b>Radio silence wins.</b> An operator-set RF OFF mode holds reports on the device and transmits nothing until the radio comes back.</li>
+        <li><b>Built to transfer.</b> As an active-duty founder I can't field it myself, so I built it to hand off cleanly to a company that can.</li>
+      </ul>
+      <div class="nums">
+        <div><b>434</b><span>automated checks</span></div>
+        <div><b>5</b><span>design bugs caught by formal model checking</span></div>
+        <div><b>98%</b><span>mutation score on safety-critical code</span></div>
+      </div>
+      <p class="status"><b>Status:</b> bench prototype demonstrated with ATAK-CIV, a local TAK Server and WinTAK. The trigger is simulated with a game controller; it isn't yet connected to real counter-drone hardware or field tested. Packaged for sale; the buyer handles signing and military ATAK release.</p>
+    </div>
+    <ol class="tl">
+      <li><time>Summer 2026</time><strong>Defined the problem</strong><span>Counter-drone engagements left no automatic record on the common operating picture.</span></li>
+      <li><time>Sept 12, 2026</time><strong>Running on a phone</strong><span>Built, installed and loaded inside ATAK-CIV on an Android phone.</span></li>
+      <li><time>Sept 19, 2026</time><strong>Two-computer demo</strong><span>The phone sent a hostile-drone report through a TAK Server, and WinTAK on a separate computer drew it. Recorded on video.</span></li>
+      <li><time>Oct 2026</time><strong>Formal verification</strong><span>TLA+ model checking found send-path bugs the tests missed, including a radio-silence race; each was fixed and re-checked clean.</span></li>
+      <li><time>Nov 2026</time><strong>Radio-silence test</strong><span>With RF OFF on, the phone held the report; when the radio came back on, it sent it automatically.</span></li>
+      <li class="hit"><time>Now</time><strong>Sale-ready asset</strong><span>Packaged for a buyer to submit for TAK Product Center signing and release on military ATAK.</span></li>
+      <li class="next"><time>Next (planned)</time><strong>Lattice integration</strong><span>Shape each report so it parses cleanly as an entity in Anduril's Lattice platform. Not started yet.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band proj" id="snare">
+  <div class="wrap grid">
+    <div>
+      <span class="tag">Case study · Hardware concept</span>
+      <h2>SNARE: a counter-drone net concept, taken to prototype-ready</h2>
+      <dl class="meta"><dt>Outcome</dt><dd>A prototype-ready design: parametric CAD, an independently cross-checked physics model, a filed provisional patent and an Army xTech white paper.</dd><dt>My role</dt><dd>Inventor and product lead, working solo and off duty with AI tools.</dd></dl>
+      <p>Drone footage from Ukraine showed soldiers with nothing left once a small drone got past every other defense. SNARE (Soldier-Worn Net Aerial Response Effector) is a belt-carried net launcher concept for that last layer. It is ready for prototyping: designed, modeled and patent pending, but not yet built or tested.</p>
+      <h3>What I did</h3>
+      <ul class="pts">
+        <li>Took it from operational gap to parametric CAD and a filed U.S. provisional patent application.</li>
+        <li>Built a Rust physics model with the Rapier engine to cross-check my own net-impact model before spending money on hardware. The two agreed on 18 of 20 test cases, and when the check showed my original catch-odds rule was too optimistic, I revised the estimate down.</li>
+        <li>Used the modeling to trade performance against one-handed recoil.</li>
+        <li>Submitted a white paper to the Army xTech|Search 10 competition and met Oklahoma State University's New Product Development Center about prototyping.</li>
+        <li>Kept the design simple and mostly 3D-printable so the first prototype is fast and cheap to build, and held hardware spending until xTech feedback arrives in January 2027.</li>
+      </ul>
+      <p class="status"><b>Status:</b> ready for prototyping. CAD and physics modeling are done and the patent is pending. No physical unit has been built yet; catch distance and timing are what the first prototype has to prove.</p>
+    </div>
+    <ol class="tl">
+      <li><time>Aug 2026</time><strong>CAD and provisional patent</strong><span>Parametric CAD and a U.S. provisional application filed.</span></li>
+      <li><time>Oct 2026</time><strong>Physics modeling</strong><span>Independent Rust/Rapier cross-check agreed with my model on 18 of 20 cases; catch estimates revised down.</span></li>
+      <li><time>Oct 2026</time><strong>xTech|Search 10 and OSU</strong><span>White paper submitted; prototyping review with OSU's New Product Development Center.</span></li>
+      <li class="hit"><time>Now</time><strong>Ready for prototyping</strong><span>Design complete and modeled; the build waits on xTech|Search 10 feedback in January 2027.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band cv" id="resume">
+  <div class="wrap">
+    <h2>Resume</h2>
+    <p class="summary">Army First Sergeant (13F/13Z) and former special operations JTAC, qualified through the Special Operations Terminal Attack Controller Course, with 15+ years in joint fires, targeting, program management and foreign-partner advising. I run programs, lead large teams, translate mission needs into requirements, brief technical and non-technical audiences, and use AI tools to turn those requirements into tested, working products.</p>
+    <div class="cvgrid">
+      <div>
+        <div class="job"><div class="jh"><h3>Founder</h3><time>2026 – Present</time></div>
+          <p class="org">Terminal Applied Solutions Group, LLC (TASG) · <a href="https://tasgdefense.com" target="_blank" rel="noopener">tasgdefense.com</a> · off duty, private capacity</p>
+          <ul>
+            <li>Briefed TASG concepts to several defense companies and submitted a white paper to the Army xTech|Search 10 competition.</li>
+            <li><b>Terminal Link:</b> wrote the requirements and directed AI-assisted development of an ATAK plugin that turns each use of a counter-drone device into an automatic hostile-drone report; bench-demonstrated across two computers through a TAK Server in September 2026, and packaged as a sale-ready asset for a buyer to take through TAK Product Center signing for military ATAK.</li>
+            <li><b>SNARE:</b> took a net-launcher concept from operational gap to a prototype-ready design: parametric CAD, Rust physics modeling and a U.S. provisional patent application.</li>
+          </ul></div>
+        <div class="job"><div class="jh"><h3>First Sergeant (Senior Operations Manager)</h3><time>Apr 2026 – Present</time></div>
+          <p class="org">Officer Training Battery, 1st Battalion, 30th Field Artillery · Fort Sill, OK</p>
+          <ul>
+            <li>Lead operations, readiness and discipline for 85 cadre supporting a training pipeline of up to 500 new Field Artillery lieutenants.</li>
+            <li>Taught the battalion's instructors and command team, about 120 officers and NCOs, to use generative AI tools for efficiency and problem solving.</li>
+            <li>Drafted the brigade commander's FY28 course-scheduling proposal.</li>
+          </ul></div>
+        <div class="job"><div class="jh"><h3>Senior Fire Support NCO and Group JTAC Program Manager</h3><time>Mar 2025 – Mar 2026</time></div>
+          <p class="org">1st Battalion, 3rd Special Forces Group (Airborne), USASOC · Fort Bragg, NC</p>
+          <ul>
+            <li>Served as an operational special operations JTAC and managed the JTAC program for the Group's Green Beret JTACs.</li>
+            <li>Kept 100% of controllers qualified and passed a U.S. Special Operations Command records review with zero deficiencies.</li>
+            <li>Planned five live close air support events across four states with U.S. Air Force and NATO allied aircrews; created a virtual JTAC training scenario adopted as a Group standard.</li>
+          </ul></div>
+        <div class="job"><div class="jh"><h3>Military Advisor (South America); First Sergeant (final 7 months)</h3><time>Mar 2022 – Mar 2025</time></div>
+          <p class="org">3rd Squadron, 1st Security Force Assistance Brigade · Fort Benning, GA</p>
+          <ul>
+            <li>Led a 30-person advisor team; trained 200+ Ecuadorian and Honduran military leaders and contributed to Ecuador's urban warfare doctrine.</li>
+            <li>Closed out $40M+ in equipment during the unit's deactivation with zero losses.</li>
+          </ul></div>
+        <div class="job"><div class="jh"><h3>Military Advisor (Iraq)</h3><time>Feb 2019 – Oct 2020</time></div>
+          <p class="org">3rd Security Force Assistance Brigade · Erbil, Iraq</p>
+          <ul><li>Advised Iraqi Ranger and Peshmerga forces, including on mortar employment.</li></ul></div>
+        <div class="job"><div class="jh"><h3>Fire Support NCO</h3><time>2011 – 2022</time></div>
+          <p class="org">25th Infantry Division (Fort Wainwright, AK) and other units</p>
+          <ul><li>Fire support and targeting roles; instructor at the 25th Infantry Division Lightning Academy; combat deployments to Afghanistan and Iraq.</li></ul></div>
+      </div>
+      <aside class="side">
+        <section><h3>Education</h3><ul><li>MBA, Post University (expected summer 2027)</li><li>B.S. Business Administration, Post University (2025)</li></ul></section>
+        <section><h3>Qualification</h3><ul><li>Special operations JTAC, qualified through the Special Operations Terminal Attack Controller Course (top 10%)</li></ul></section>
+        <section><h3>Clearance</h3><ul><li>Active Top Secret/SCI clearance</li><li>Combat Action Badge</li></ul></section>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer class="band foot" id="contact">
+  <div class="wrap">
+    <h2>Let's talk</h2>
+    <a class="mail" href="mailto:nick@tasgdefense.com">Email nick@tasgdefense.com</a>
+    <div class="row">
+      <span>Email: <a href="mailto:nick@tasgdefense.com">nick@tasgdefense.com</a></span>
+      <span>LinkedIn: <a href="https://linkedin.com/in/nsulewsky" target="_blank" rel="noopener">linkedin.com/in/nsulewsky</a></span>
+      <span>GitHub: <a href="https://github.com/nsulewsky1" target="_blank" rel="noopener">github.com/nsulewsky1</a></span>
+      <span>Oklahoma · remote or relocation</span>
+    </div>
+    <small>All Terminal Applied Solutions Group, LLC (TASG) work is done off duty, in a private capacity, and separate from my U.S. Army duties. Views and projects here are my own and are not endorsed by the U.S. Army or Department of Defense.</small>
+  </div>
+</footer>
+
+<script>
+{
+const s=document.getElementById('rs');
+const st=[['C-UAS device','Used by hand'],['Bluetooth link','Device to phone'],['Android phone','ATAK + Terminal Link'],['TAK Server','Local network'],['WinTAK','Second machine']];
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const draw=()=>{
+  const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+  const v=W<600;const n=st.length;let pts,lab;
+  if(!v){
+    const m=Math.min(80,W*.09),y=H*.5;
+    pts=st.map((_,i)=>[m+i*(W-2*m)/(n-1),y]);
+    lab=pts.map(([x,y],i)=>`<text x="${x}" y="${y+40}" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">${st[i][0]}</text><text x="${x}" y="${y+60}" text-anchor="middle" font-size="13" fill="#d8f0c2">${st[i][1]}</text>`).join('');
+  }else{
+    const x=28,t=38,b=H-44;
+    pts=st.map((_,i)=>[x,t+i*(b-t)/(n-1)]);
+    lab=pts.map(([x,y],i)=>`<text x="${x+26}" y="${y-2}" font-size="15" font-weight="600" fill="#fff">${st[i][0]}</text><text x="${x+26}" y="${y+17}" font-size="13" fill="#d8f0c2">${st[i][1]}</text>`).join('');
+  }
+  const d='M'+pts.map(p=>p.join(' ')).join(' L');
+  const [ex,ey]=pts[n-1];
+  const hx=v?Math.max(ex+220,W-44):ex,hy=v?ey:ey-62;
+  const dia=`<g transform="translate(${hx} ${hy})"><rect x="-13" y="-13" width="26" height="26" transform="rotate(45)" fill="#e0352b" stroke="#fff" stroke-width="2"><animate attributeName="opacity" values="1;.35;1" dur="4s" repeatCount="indefinite"/></rect></g>`;
+  const hl=v?`<text x="${hx}" y="${hy+34}" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">Hostile UAS</text>`:`<text x="${hx-24}" y="${hy+5}" text-anchor="end" font-size="13" font-weight="600" fill="#fff">Hostile UAS marker</text>`;
+  const conn=v?`<line x1="${ex+156}" y1="${ey}" x2="${hx-20}" y2="${hy}" stroke="#e0352b" stroke-width="2" stroke-dasharray="4 5"/>`:`<line x1="${ex}" y1="${ey-14}" x2="${hx}" y2="${hy+20}" stroke="#e0352b" stroke-width="2" stroke-dasharray="4 5"/>`;
+  const nodes=pts.map(([x,y],i)=>`<circle cx="${x}" cy="${y}" r="13" fill="#0f3d30" stroke="${i==0?'#5c9cf0':'#d8f0c2'}" stroke-width="5"/>`).join('');
+  const tok=calm?'':`<circle r="6" fill="#fff"><animateMotion dur="4s" repeatCount="indefinite" path="${d}" keyPoints="0;1;1" keyTimes="0;.8;1" calcMode="linear"/></circle>`;
+  const vlab=v?lab.replace(/text-anchor="middle" /g,''):lab;
+  s.innerHTML=`<path d="${d}" fill="none" stroke="#d8f0c2" stroke-opacity=".9" stroke-width="7" stroke-linecap="round"/>${nodes}${tok}${conn}${dia}${hl}${vlab}`;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);draw();
+}
+</script>
+</body>
+</html>
