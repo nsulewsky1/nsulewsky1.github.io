@@ -7,7 +7,7 @@
 <title>Nick Sulewsky — Defense Tech Portfolio</title>
 <meta name="description" content="U.S. Army First Sergeant and former special operations JTAC building tested defense technology. Founder of Terminal Applied Solutions Group, LLC (TASG). Case studies in ATAK counter-UAS software (Terminal Link) and a CAD-complete, simulation-tested counter-drone net concept ready for prototype build (SNARE).">
 <meta property="og:title" content="Nick Sulewsky — Defense Tech Portfolio">
-<meta property="og:description" content="Army First Sergeant and special operations JTAC turning operator problems into tested defense prototypes.">
+<meta property="og:description" content="Army First Sergeant and former special operations JTAC turning operator problems into tested defense technology.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nsulewsky1.github.io/">
 <meta property="og:image" content="https://nsulewsky1.github.io/headshot.jpg">
@@ -137,6 +137,10 @@ a{color:inherit}
 .photo{width:clamp(150px,17vw,210px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;border:4px solid var(--lime);box-shadow:0 0 0 8px rgba(216,240,194,.12)}
 .seek{margin:16px 0 0;font-size:16px;color:#fff}
 .seek b{color:var(--lime);font-weight:600}
+.actions{display:flex;flex-wrap:wrap;gap:10px 12px;margin:20px 0 0}
+.actions a{display:inline-block;padding:11px 18px;border-radius:8px;font-weight:600;text-decoration:none;border:1px solid rgba(216,240,194,.6);color:#fff}
+.actions a.primary{background:var(--lime);color:#0f3d30;border-color:var(--lime)}
+.actions a:hover,.actions a:focus-visible{background:#fff;color:#0f3d30;border-color:#fff}
 .meta{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 16px;margin:18px 0 0;padding:16px 18px;background:var(--panel);border-radius:10px;font-size:16px}
 .meta dt{font-weight:700;color:var(--acc)}
 .meta dd{margin:0}
@@ -152,7 +156,8 @@ a,button{-webkit-tap-highlight-color:rgba(216,240,194,.25)}
   .nav nav{gap:2px 16px;align-items:center}
   .nav a{font-size:15px}
   .nav a.cta{padding:6px 12px}
-  .facts li{font-size:13px}
+  .actions a{flex:1 1 100%;text-align:center}
+  .facts li{font-size:13px;white-space:normal}
   .meta{grid-template-columns:minmax(0,1fr);gap:2px}
   .meta dd{margin-bottom:8px}
   .nums{grid-template-columns:minmax(0,1fr);gap:8px}
@@ -171,9 +176,11 @@ a,button{-webkit-tap-highlight-color:rgba(216,240,194,.25)}
     <div class="nav"><b>Nick Sulewsky</b><nav><a href="#terminal-link">Terminal Link</a><a href="#snare">SNARE</a><a href="#resume">Resume</a><a class="cta" href="#contact">Contact</a></nav></div>
     <div class="intro"><div>
     <h1>I turn field problems into tested, working tools.</h1>
-    <p class="lede">Former special operations JTAC and Army First Sergeant with 15+ years running programs and leading teams in joint fires. I'm not a software engineer. Off duty, I founded <a href="https://tasgdefense.com" target="_blank" rel="noopener">TASG</a>, where I design the product, direct AI tools to build it, and test it until it holds up.</p>
-    <p class="seek"><b>Looking for:</b> Mission Manager, Product Manager and Technical Program Manager roles in defense tech</p>
-    <ul class="facts"><li>Active TS/SCI</li><li>Remote or relocation</li><li>MBA, Post University (summer 2027)</li></ul>
+    <p class="lede">Army First Sergeant and former special operations JTAC with 15+ years running programs and leading teams in joint fires. Off duty, I founded <a href="https://tasgdefense.com" target="_blank" rel="noopener">TASG</a>, where I own the product requirements, direct AI-assisted development, evaluate design decisions and, for Terminal Link, validate results on real hardware.</p>
+    <p class="seek"><b>Open to</b> professional networking and future opportunities in defense technology, including mission management, technical program management, product management and forward-deployed operations. Willing to relocate, travel internationally and support operations in austere environments.</p>
+    <p class="seek"><b>Roles of interest:</b> Mission Manager and Forward Deployed Mission Manager; also Deployment Strategist, Technical Program Manager and Product Manager.</p>
+    <ul class="facts"><li>Active TS/SCI</li><li>Remote, hybrid or on-site</li><li>Open to relocation and travel, including forward deployment</li><li>MBA candidate, expected 2027</li></ul>
+    <p class="actions"><a class="primary" href="Nicholas_Sulewsky_Resume.pdf" download>Download résumé</a><a href="#terminal-link">View case studies</a></p>
     </div><img class="photo" src="headshot.jpg" width="210" height="210" alt="Nick Sulewsky"></div>
     <div class="fig" id="route" role="img" aria-label="Terminal Link data path: a handheld counter-drone device reports to an Android phone running ATAK, which sends a Cursor-on-Target hostile drone report through a TAK Server to WinTAK on a second computer."><svg id="rs"></svg></div>
     <p class="cap">Terminal Link bench demo, September 2026: a trigger press (simulated with a Bluetooth game controller) became a hostile-drone marker on a second computer running WinTAK, with no typing by the operator. TASG work is done off duty in a private capacity; views are my own and do not represent the U.S. Army or DoD.</p>
@@ -185,8 +192,8 @@ a,button{-webkit-tap-highlight-color:rgba(216,240,194,.25)}
     <h2>What I bring</h2>
     <div class="wg">
       <div><h3>I've been the user</h3><p>I controlled live close air support as a special operations JTAC. I write requirements from the operator's seat, because I've sat in it.</p></div>
-      <div><h3>I use AI as leverage</h3><p>I don't write code; I define what to build, direct AI tools to build it, and debug on real hardware. That took Terminal Link from an idea to a working ATAK plugin in months, and I've taught 120 officers and NCOs to use AI the same way.</p></div>
-      <div><h3>I prove what I claim</h3><p>Because AI writes the code, I demand evidence: 434 automated checks, formal model checking that caught five design bugs, and a 98% mutation score on safety-critical code.</p></div>
+      <div><h3>I use AI as leverage</h3><p>I own the product requirements, direct AI-assisted development, evaluate design decisions and validate Terminal Link results on real hardware. The code is AI-written under my direction, and I stay accountable for the requirements and the evidence. That took Terminal Link from an idea to a working ATAK plugin in months, and I've taught about 120 officers and NCOs to use generative AI tools for efficiency and problem solving.</p></div>
+      <div><h3>I prove what I claim</h3><p>Because AI writes the code, I demand evidence: an automated verification suite, formal modeling that surfaced design issues the tests had missed, and deliberate failure injection on the safety-critical code.</p></div>
       <div><h3>I run programs</h3><p>Managed the 3rd Special Forces Group JTAC program (zero-deficiency SOCOM review), run operations for 85 cadre and up to 500 officers, and closed out $40M+ in equipment with zero losses. Active TS/SCI.</p></div>
     </div>
   </div>
@@ -197,16 +204,16 @@ a,button{-webkit-tap-highlight-color:rgba(216,240,194,.25)}
     <div>
       <span class="tag">Case study · Tactical software</span>
       <h2>Terminal Link: from an operational gap to a debugged ATAK-CIV plugin</h2>
-      <dl class="meta"><dt>Outcome</dt><dd>A debugged ATAK plugin, demonstrated across two computers and packaged as a sale-ready asset, backed by 434 passing checks.</dd><dt>My role</dt><dd>Product owner and builder. I wrote the requirements, directed the AI tools, tested on my own hardware and packaged the release, with no engineering team.</dd></dl>
-      <p>When a soldier uses a handheld counter-drone device in contact, nothing reaches the tactical map unless someone stops to type a report. Terminal Link is an ATAK plugin that turns each use into an automatic Cursor-on-Target (CoT) hostile-drone report the whole network can see. I spent months taking it from an idea to a debugged plugin running in ATAK-CIV. The goal was a sale-ready software asset: proven on the civilian ATAK SDK and packaged so a buying company can take it through the TAK Product Center's signing process for military ATAK.</p>
+      <dl class="meta"><dt>Outcome</dt><dd>A debugged ATAK plugin, demonstrated across two computers, with source, documentation and an evidence package organized for transfer, backed by an automated verification suite.</dd><dt>My role</dt><dd>Product owner and program lead. I wrote the requirements, directed the AI-assisted development, tested on my own hardware and packaged the release, with no engineering team.</dd></dl>
+      <p>When a soldier uses a handheld counter-drone device in contact, nothing reaches the tactical map unless someone stops to type a report. Terminal Link is an ATAK plugin that turns each use into an automatic Cursor-on-Target (CoT) hostile-drone report the whole network can see. I spent months taking it from an idea to a debugged plugin running in ATAK-CIV. The goal was a transferable software asset: proven on the civilian ATAK SDK and documented so another organization can take it through the TAK Product Center's signing process for military ATAK.</p>
       <h3>What I did</h3>
       <ul class="pts">
         <li>Wrote the requirements from the operator's seat: the report happens with no typing in contact, and the plugin never arms, aims or fires anything.</li>
-        <li>Directed Claude, ChatGPT, Gemini and Grok through 40+ release candidates, then built, installed and debugged each one on my own Android phone.</li>
-        <li>Had the send logic and device message ordering model-checked with TLA+. It found five design bugs the tests had missed, including a way radio silence could be broken and a duplicate send. Each was fixed and re-checked clean.</li>
-        <li>Proved the tests actually catch failures: a 98% mutation score on the safety-critical code across two mutation tools, plus deliberate failure injection.</li>
-        <li>Packaged it for transfer: source, build steps and evidence a buyer's engineers can rebuild and submit for TAK Product Center signing without depending on me.</li>
-        <li>Kept an evidence package a buyer's engineers can audit: every number generated from captured logs, every claim labeled as executed or only declared, static analysis (SpotBugs, FindSecBugs, Error Prone, NullAway) with every finding triaged, a secret scan and a software bill of materials.</li>
+        <li>Directed AI-assisted development through 30+ release candidates, then built, installed and debugged each one on my own Android phone.</li>
+        <li>Had the send logic and device message ordering formally modeled. The modeling surfaced design issues the tests had missed. Each was fixed and re-checked.</li>
+        <li>Checked that the tests actually catch failures by deliberately injecting faults into the safety-critical code.</li>
+        <li>Packaged it for transfer: source, build steps and documentation another team's engineers can rebuild and submit for TAK Product Center signing without depending on me.</li>
+        <li>Kept an evidence package engineers can audit: results captured in logs, claims labeled as executed or only declared, static checks, a known-limitations document and a software bill of materials.</li>
       </ul>
       <h3>Key decisions</h3>
       <ul class="pts">
@@ -216,20 +223,19 @@ a,button{-webkit-tap-highlight-color:rgba(216,240,194,.25)}
         <li><b>Built to transfer.</b> As an active-duty founder I can't field it myself, so I built it to hand off cleanly to a company that can.</li>
       </ul>
       <div class="nums">
-        <div><b>434</b><span>automated checks</span></div>
-        <div><b>5</b><span>design bugs caught by formal model checking</span></div>
-        <div><b>98%</b><span>mutation score on safety-critical code</span></div>
+        <div><b>30+</b><span>release candidates built and tested</span></div>
+        <div><b>0</b><span>arm, aim or fire functions</span></div>
+        <div><b>2</b><span>computers in the bench demonstration</span></div>
       </div>
-      <p class="status"><b>Status:</b> bench prototype demonstrated with ATAK-CIV, a local TAK Server and WinTAK. The trigger is simulated with a game controller; it isn't yet connected to real counter-drone hardware or field tested. Packaged for sale; the buyer handles signing and military ATAK release.</p>
+      <p class="status"><b>Status:</b> bench prototype demonstrated with ATAK-CIV, a local TAK Server and WinTAK. The trigger is simulated with a game controller; it isn't yet connected to real counter-drone hardware or field tested. Packaged for transfer; signing and military ATAK release would be handled by the receiving organization.</p>
     </div>
     <ol class="tl">
       <li><time>Summer 2026</time><strong>Defined the problem</strong><span>Counter-drone engagements left no automatic record on the common operating picture.</span></li>
       <li><time>Sept 12, 2026</time><strong>Running on a phone</strong><span>Built, installed and loaded inside ATAK-CIV on an Android phone.</span></li>
       <li><time>Sept 19, 2026</time><strong>Two-computer demo</strong><span>The phone sent a hostile-drone report through a TAK Server, and WinTAK on a separate computer drew it. Recorded on video.</span></li>
-      <li><time>Oct 2026</time><strong>Formal verification</strong><span>TLA+ model checking found send-path bugs the tests missed, including a radio-silence race; each was fixed and re-checked clean.</span></li>
-      <li><time>Nov 2026</time><strong>Radio-silence test</strong><span>With RF OFF on, the phone held the report; when the radio came back on, it sent it automatically.</span></li>
-      <li class="hit"><time>Now</time><strong>Sale-ready asset</strong><span>Packaged for a buyer to submit for TAK Product Center signing and release on military ATAK.</span></li>
-      <li class="next"><time>Next (planned)</time><strong>Lattice integration</strong><span>Shape each report so it parses cleanly as an entity in Anduril's Lattice platform. Not started yet.</span></li>
+      <li><time>Oct 2026</time><strong>Formal modeling</strong><span>Formal modeling of the send path surfaced design issues the tests had missed; each was fixed and re-checked.</span></li>
+      <li><time>Nov 2026</time><strong>Radio-silence test</strong><span>With RF OFF on, the phone held the report instead of sending it.</span></li>
+      <li class="hit"><time>Now</time><strong>Packaged for transfer</strong><span>Source and documentation organized so another organization can submit it for TAK Product Center signing and release on military ATAK.</span></li>
     </ol>
   </div>
 </section>
@@ -244,7 +250,7 @@ a,button{-webkit-tap-highlight-color:rgba(216,240,194,.25)}
       <h3>What I did</h3>
       <ul class="pts">
         <li>Took it from operational gap to parametric CAD and a filed U.S. provisional patent application.</li>
-        <li>Built a Rust physics model with the Rapier engine to cross-check my own net-impact model before spending money on hardware. The two agreed on 18 of 20 test cases, and when the check showed my original catch-odds rule was too optimistic, I revised the estimate down.</li>
+        <li>Built a Rust physics model with the Rapier engine to cross-check my own net-impact model before spending money on hardware. The two largely agreed, and when the check showed my original catch-odds rule was too optimistic, I revised the estimate down.</li>
         <li>Used the modeling to trade performance against one-handed recoil.</li>
         <li>Submitted a white paper to the Army xTech|Search 10 competition and met Oklahoma State University's New Product Development Center about prototyping.</li>
         <li>Kept the design simple and mostly 3D-printable so the first prototype is fast and cheap to build, and held hardware spending until xTech feedback arrives in January 2027.</li>
@@ -253,7 +259,7 @@ a,button{-webkit-tap-highlight-color:rgba(216,240,194,.25)}
     </div>
     <ol class="tl">
       <li><time>Aug 2026</time><strong>CAD and provisional patent</strong><span>Parametric CAD and a U.S. provisional application filed.</span></li>
-      <li><time>Oct 2026</time><strong>Physics modeling</strong><span>Independent Rust/Rapier cross-check agreed with my model on 18 of 20 cases; catch estimates revised down.</span></li>
+      <li><time>Oct 2026</time><strong>Physics modeling</strong><span>Independent Rust/Rapier cross-check largely agreed with my model; catch estimates revised down.</span></li>
       <li><time>Oct 2026</time><strong>xTech|Search 10 and OSU</strong><span>White paper submitted; prototyping review with OSU's New Product Development Center.</span></li>
       <li class="hit"><time>Now</time><strong>Ready for prototyping</strong><span>Design complete and modeled; the build waits on xTech|Search 10 feedback in January 2027.</span></li>
     </ol>
@@ -263,15 +269,19 @@ a,button{-webkit-tap-highlight-color:rgba(216,240,194,.25)}
 <section class="band cv" id="resume">
   <div class="wrap">
     <h2>Resume</h2>
-    <p class="summary">Army First Sergeant (13F/13Z) and former special operations JTAC, qualified through the Special Operations Terminal Attack Controller Course, with 15+ years in joint fires, targeting, program management and foreign-partner advising. I run programs, lead large teams, translate mission needs into requirements, brief technical and non-technical audiences, and use AI tools to turn those requirements into tested, working products.</p>
+    <p class="summary">Army First Sergeant (13F/13Z) and former special operations JTAC, qualified through the Special Operations Terminal Attack Controller Course, with 15+ years in joint fires, targeting, program management and foreign-partner advising. I run programs, lead large multidisciplinary teams, translate operational requirements into products, evaluate engineering evidence, brief technical and non-technical audiences, and direct AI-assisted development of tested, working tools. As founder of TASG, I took an initiative from problem identification through business formation, technical development, verification and commercialization preparation.</p>
     <div class="cvgrid">
       <div>
-        <div class="job"><div class="jh"><h3>Founder</h3><time>2026 – Present</time></div>
-          <p class="org">Terminal Applied Solutions Group, LLC (TASG) · <a href="https://tasgdefense.com" target="_blank" rel="noopener">tasgdefense.com</a> · off duty, private capacity</p>
+        <div class="job"><div class="jh"><h3>Founder</h3><time>Jul 2026 &ndash; Present</time></div>
+          <p class="org">Terminal Applied Solutions Group, LLC (TASG) &middot; <a href="https://tasgdefense.com" target="_blank" rel="noopener">tasgdefense.com</a> &middot; independent, off-duty venture</p>
           <ul>
-            <li>Briefed TASG concepts to several defense companies and submitted a white paper to the Army xTech|Search 10 competition.</li>
-            <li><b>Terminal Link:</b> wrote the requirements and directed AI-assisted development of an ATAK plugin that turns each use of a counter-drone device into an automatic hostile-drone report; bench-demonstrated across two computers through a TAK Server in September 2026, and packaged as a sale-ready asset for a buyer to take through TAK Product Center signing for military ATAK.</li>
-            <li><b>SNARE:</b> took a net-launcher concept from operational gap to a CAD-complete, simulation-tested design ready for prototype build: parametric CAD, Rust physics modeling and a U.S. provisional patent application.</li>
+            <li>Established a defense technology company as a single-member LLC, completing business formation, SAM.gov registration and CAGE code acquisition, and launching its corporate identity and website.</li>
+            <li>Independently authored and submitted a white paper and supporting materials to the Army xTech|Search 10 competition.</li>
+            <li><b>Terminal Link:</b> directed AI-assisted product development from requirements through bench demonstration and verification of an ATAK plugin that turns each use of a counter-drone device into an automatic hostile-drone report; bench-demonstrated across two computers through a TAK Server in September 2026 and packaged for transfer, with documentation for the TAK Product Center signing process for military ATAK.</li>
+            <li><b>SNARE:</b> took a net-launcher concept from operational gap to a CAD-complete, simulation-tested design ready for prototype build, using parametric CAD and Rust physics modeling.</li>
+            <li>Managed IP development, including a U.S. provisional patent application for SNARE, and commercialization planning for both products.</li>
+            <li>Engaged Oklahoma State University engineering resources, which evaluated the SNARE concept, to explore product development.</li>
+            <li>TASG's technology and IP are described at <a href="https://tasgdefense.com" target="_blank" rel="noopener">tasgdefense.com</a>.</li>
           </ul></div>
         <div class="job"><div class="jh"><h3>First Sergeant (Senior Operations Manager)</h3><time>Apr 2026 – Present</time></div>
           <p class="org">Officer Training Battery, 1st Battalion, 30th Field Artillery · Fort Sill, OK</p>
@@ -301,9 +311,11 @@ a,button{-webkit-tap-highlight-color:rgba(216,240,194,.25)}
           <ul><li>Fire support and targeting roles; instructor at the 25th Infantry Division Lightning Academy; combat deployments to Afghanistan and Iraq.</li></ul></div>
       </div>
       <aside class="side">
-        <section><h3>Education</h3><ul><li>MBA, Post University (expected summer 2027)</li><li>B.S. Business Administration, Post University (2025)</li></ul></section>
+        <section><h3>Education</h3><ul><li>MBA candidate, Post University (expected 2027)</li><li>B.S. Business Administration, Post University (2025)</li></ul></section>
         <section><h3>Qualification</h3><ul><li>Special operations JTAC, qualified through the Special Operations Terminal Attack Controller Course (top 10%)</li></ul></section>
-        <section><h3>Clearance</h3><ul><li>Active Top Secret/SCI clearance</li><li>Combat Action Badge</li></ul></section>
+        <section><h3>Clearance</h3><ul><li>Active Top Secret/SCI clearance</li></ul></section>
+        <section><h3>Awards</h3><ul><li>Combat Action Badge</li></ul></section>
+        <section><h3>Core capabilities</h3><ul><li>Requirements development</li><li>Product ownership</li><li>Technical program management</li><li>Systems integration</li><li>Verification and validation</li><li>AI-assisted development</li><li>Risk management</li></ul></section>
       </aside>
     </div>
   </div>
