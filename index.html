@@ -62,6 +62,9 @@ a{color:inherit}
 .fig text{font-family:Inter,sans-serif}
 .cap{font-size:14px;margin:10px 0 0;max-width:62em;color:var(--lime);opacity:.9}
 
+.lead{border-bottom:1px solid var(--line);padding-block:clamp(22px,3vw,40px)}
+.lead .nums{margin:0}
+.lead .nums b{font-size:clamp(26px,3vw,34px)}
 /* Projects */
 .proj{border-bottom:1px solid var(--line)}
 .grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
@@ -173,12 +176,11 @@ a,button{-webkit-tap-highlight-color:rgba(216,240,194,.25)}
 
 <header class="band hero">
   <div class="wrap">
-    <div class="nav"><b>Nick Sulewsky</b><nav><a href="#terminal-link">Terminal Link</a><a href="#snare">SNARE</a><a href="#resume">Resume</a><a class="cta" href="#contact">Contact</a></nav></div>
+    <div class="nav"><b>Nick Sulewsky</b><nav><a href="#terminal-link">Terminal Link</a><a href="#snare">SNARE</a><a href="#terminal-guard">Terminal Guard</a><a href="#resume">Resume</a><a class="cta" href="#contact">Contact</a></nav></div>
     <div class="intro"><div>
     <h1>I turn field problems into tested, working tools.</h1>
-    <p class="lede">Army First Sergeant and former special operations JTAC with 15+ years running programs and leading teams in joint fires. Off duty, I founded <a href="https://tasgdefense.com" target="_blank" rel="noopener">TASG</a>, where I own the product requirements, direct AI-assisted development, evaluate design decisions and, for Terminal Link, validate results on real hardware.</p>
-    <p class="seek"><b>Open to</b> professional networking and future opportunities in defense technology, including mission management, technical program management, product management and forward-deployed operations. Willing to relocate, travel internationally and support operations in austere and hostile environments.</p>
-    <p class="seek"><b>Roles of interest:</b> Mission Manager and Forward Deployed Mission Manager; also Deployment Strategist, Technical Program Manager and Product Manager.</p>
+    <p class="lede">Army First Sergeant and former special operations JTAC with 15+ years leading teams and managing military programs. As founder of TASG, I translate operational problems into product requirements, direct AI-assisted development and validate working software on real hardware.</p>
+    <p class="seek">Open to future opportunities in mission management, technical program management, product management and forward-deployed operations worldwide.</p>
     <ul class="facts"><li>Active TS/SCI</li><li>Remote, hybrid or on-site</li><li>Open to relocation and travel, including forward deployment</li><li>MBA candidate, expected 2027</li></ul>
     <p class="actions"><a class="primary" href="Nicholas_Sulewsky_Resume.pdf" download>Download résumé</a><a href="#terminal-link">View case studies</a></p>
     </div><img class="photo" src="headshot.jpg" width="210" height="210" alt="Nick Sulewsky"></div>
@@ -195,6 +197,17 @@ a,button{-webkit-tap-highlight-color:rgba(216,240,194,.25)}
       <div><h3>I use AI as leverage</h3><p>I own the product requirements, direct AI-assisted development, evaluate design decisions and validate Terminal Link results on real hardware. The code is AI-written under my direction, and I stay accountable for the requirements and the evidence. That took Terminal Link from an idea to a working ATAK plugin in months, and I've taught about 120 officers and NCOs to use generative AI tools for efficiency and problem solving.</p></div>
       <div><h3>I prove what I claim</h3><p>Because AI writes the code, I demand evidence: an automated verification suite, formal modeling that surfaced design issues the tests had missed, and deliberate failure injection on the safety-critical code.</p></div>
       <div><h3>I run programs</h3><p>Managed the 3rd Special Forces Group JTAC program (zero-deficiency SOCOM review), run operations for 85 cadre and up to 500 officers, and closed out $40M+ in equipment with zero losses. Active TS/SCI.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band lead" aria-label="Leadership at a glance">
+  <div class="wrap">
+    <div class="nums">
+      <div><b>15+</b><span>years of military experience</span></div>
+      <div><b>$40M+</b><span>in equipment accountability, closed out with zero losses</span></div>
+      <div><b>~120</b><span>officers and NCOs trained in AI tools</span></div>
+      <div><b>Up to 500</b><span>lieutenants per training cycle in my current battery</span></div>
     </div>
   </div>
 </section>
@@ -266,6 +279,16 @@ a,button{-webkit-tap-highlight-color:rgba(216,240,194,.25)}
   </div>
 </section>
 
+<section class="band proj" id="terminal-guard">
+  <div class="wrap">
+    <span class="tag">Case study · Experimental open-source software</span>
+    <h2>Terminal Guard: an experimental fail-closed policy engine for AI agents</h2>
+    <dl class="meta"><dt>Outcome</dt><dd>An experimental, open-source Rust library, released as v0.2.0 under the Apache 2.0 license. It is unaudited and has no deployment history.</dd><dt>My role</dt><dd>Defined the problem and the policy behavior for an open-source library, developed off duty.</dd></dl>
+    <p>Permissions handed to an AI agent don't expire by themselves, so if the people supervising it go quiet, the agent can keep doing everything it was allowed to do. Terminal Guard is a small Rust library for that gap. You give it a policy that says, for each action, whether it is allowed at each of four contact levels; as time since the last verified human contact grows, the level drops and the agent's permissions shrink with it. Getting the network back doesn't undo that: only a new message signed with a trusted human contact key restores permissions. Every decision is written to a signed, hash-chained log that anyone with the audit public key can check, and unknown actions, errors and failed audit writes all come back as denied.</p>
+    <p class="status"><b>Status:</b> experimental and unaudited. <a href="https://github.com/nsulewsky1/terminal-guard" target="_blank" rel="noopener">Source on GitHub</a>.</p>
+  </div>
+</section>
+
 <section class="band cv" id="resume">
   <div class="wrap">
     <h2>Resume</h2>
@@ -298,7 +321,7 @@ a,button{-webkit-tap-highlight-color:rgba(216,240,194,.25)}
             <li>Kept 100% of controllers qualified and passed a U.S. Special Operations Command records review with zero deficiencies.</li>
             <li>Planned five live close air support events across four states with U.S. Air Force and NATO allied aircrews; created a virtual JTAC training scenario adopted as a Group standard.</li>
           </ul></div>
-        <div class="job"><div class="jh"><h3>Military Advisor (South America); First Sergeant (final 7 months)</h3><time>Mar 2022 – Mar 2025</time></div>
+        <div class="job"><div class="jh"><h3>Military Advisor (Latin America); First Sergeant (final 7 months)</h3><time>Mar 2022 – Mar 2025</time></div>
           <p class="org">3rd Squadron, 1st Security Force Assistance Brigade · Fort Benning, GA</p>
           <ul>
             <li>Led a 30-person advisor team; trained 200+ Ecuadorian and Honduran military leaders and contributed to Ecuador's urban warfare doctrine.</li>
@@ -330,7 +353,7 @@ a,button{-webkit-tap-highlight-color:rgba(216,240,194,.25)}
       <span>Email: <a href="mailto:nick@tasgdefense.com">nick@tasgdefense.com</a></span>
       <span>LinkedIn: <a href="https://linkedin.com/in/nsulewsky" target="_blank" rel="noopener">linkedin.com/in/nsulewsky</a></span>
       <span>GitHub: <a href="https://github.com/nsulewsky1" target="_blank" rel="noopener">github.com/nsulewsky1</a></span>
-      <span>Oklahoma · remote or relocation</span>
+      <span>Oklahoma · Remote, hybrid or on-site; open to relocation and travel</span>
     </div>
     <small>All Terminal Applied Solutions Group, LLC (TASG) work is done off duty, in a private capacity, and separate from my U.S. Army duties. Views and projects here are my own and are not endorsed by the U.S. Army or Department of Defense.</small>
   </div>
