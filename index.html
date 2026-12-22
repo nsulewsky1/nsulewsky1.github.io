@@ -66,21 +66,15 @@ button{font:600 15px/1.2 Inter,sans-serif;min-height:44px;cursor:pointer}
 .act a:hover{background:#fff;color:var(--g)}
 
 /* Terminal Link Interactive Stage */
-.stage{display:grid;grid-template-columns:206px 232px minmax(52px,86px) minmax(0,1fr);gap:0 18px;align-items:center}
-.dev-col{display:grid;gap:12px;align-content:center}
-.cuas{background:#0b120f;border:1px solid #35473e;border-radius:16px;padding:12px;box-shadow:0 16px 32px rgba(0,0,0,.38)}
-.cuas-top{display:flex;justify-content:space-between;align-items:center;font:600 10px/1 var(--mono);letter-spacing:.06em;color:#a9beb3;text-transform:uppercase;margin-bottom:8px}
-.bt-pill{display:inline-flex;align-items:center;gap:5px;color:#8fd8b4}
-.bt-pill i{width:6px;height:6px;border-radius:50%;background:#38d399;display:inline-block}
-.cuas-svg{width:100%;height:auto;display:block;cursor:pointer}
-.cuas-svg .pulse{opacity:0;transform-origin:178px 40px}
-.cuas-svg.firing .pulse{animation:rfpulse .55s ease-out}
-@keyframes rfpulse{0%{opacity:.95;transform:scale(.4)}100%{opacity:0;transform:scale(1.35)}}
-#use{width:100%;border-radius:10px;border:0;padding:12px 14px;background:linear-gradient(180deg,#ef534a,#c9241b);color:#fff;font-size:15px;font-weight:700;letter-spacing:.01em;box-shadow:0 8px 18px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.25);transition:transform .1s,filter .15s;margin-top:8px}
-#use:active{transform:scale(.97)}
+.sim-banner{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 14px;font-size:14px;color:var(--lime)}
+.sim-pill{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--lime);color:var(--g);font:700 12px/1.2 var(--mono);letter-spacing:.05em;text-transform:uppercase}
+.stage{display:grid;grid-template-columns:196px 242px minmax(52px,84px) minmax(0,1fr);gap:0 18px;align-items:center}
+.dev-col{display:grid;gap:14px;justify-items:start;align-content:center}
+#use{width:152px;height:152px;border-radius:50%;border:0;background:radial-gradient(circle at 38% 30%,#f3685f,#d92c22 62%,#b3211a);color:#fff;font-size:17px;font-weight:700;padding:12px;box-shadow:0 0 0 9px #0a2b22,0 0 0 11px rgba(216,240,194,.35),0 16px 26px rgba(0,0,0,.35);margin:10px 0 6px 10px;transition:transform .12s,filter .15s}
+#use:active{transform:scale(.96)}
 #use:disabled{filter:grayscale(.75) brightness(.75);cursor:default}
-.dev-ctl{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px}
-#rf{display:flex;align-items:center;gap:10px;background:none;border:0;color:#fff;padding:0;font-size:14px}
+.dev-ctl{display:grid;gap:10px;justify-items:start}
+#rf{display:flex;align-items:center;gap:10px;background:none;border:0;color:#fff;padding:0;font-size:15px}
 #rf i{width:48px;height:26px;border-radius:13px;background:#1f8a5f;position:relative;flex:none;transition:background .2s}
 #rf i::after{content:"";position:absolute;width:20px;height:20px;top:3px;left:25px;border-radius:50%;background:#fff;transition:left .2s}
 #rf[aria-checked=false] i{background:#8b6423}
@@ -123,11 +117,9 @@ button{font:600 15px/1.2 Inter,sans-serif;min-height:44px;cursor:pointer}
 .wt-dot{width:8px;height:8px;border-radius:50%;background:#38d399;display:inline-block}
 .wt-sub{font-size:10px;color:#9bb3a6;font-weight:500}
 .wt-bar{background:#121c18;border-bottom:1px solid #22332a;padding:5px 10px;display:flex;justify-content:space-between;align-items:center;gap:8px;font:500 10.5px/1 var(--mono);color:#9bb3a6;white-space:nowrap}
-.wt-tabs{display:flex;gap:10px}
-.wt-tabs span.on{color:#d8f0c2;font-weight:600}
-.map{position:relative;aspect-ratio:16/10;overflow:hidden;border-radius:0 0 5px 5px;background:#1a241f}
+.map{position:relative;aspect-ratio:16/10;overflow:hidden;background:#1a241f}
 .map canvas,.map svg{position:absolute;inset:0;width:100%;height:100%}
-.cot-card{position:absolute;left:10px;bottom:10px;background:rgba(9,15,12,.9);border:1px solid #2d463a;border-radius:6px;padding:6px 9px;font:500 10.5px/1.35 var(--mono);color:#d7e5dd;max-width:calc(100% - 20px);pointer-events:none}
+.cot-card{background:#0b110e;border-top:1px solid #24362d;border-radius:0 0 5px 5px;padding:7px 10px;font:500 11px/1.35 var(--mono);color:#d7e5dd}
 .cot-card strong{color:#ff847d;font-weight:600}
 .base{height:13px;margin:0 -14px;background:linear-gradient(#8d9992,#56625b);border-radius:2px 2px 12px 12px}
 .say{margin-top:20px;font-weight:600;color:#fff;font-size:18px;min-height:1.6em;max-width:none}
@@ -208,9 +200,10 @@ details li{margin:0 0 8px}
 
 /* Responsive */
 @media(max-width:1120px){
-  .stage{grid-template-columns:228px 54px minmax(0,1fr);gap:20px 14px}
-  .dev-col{grid-column:1/-1;grid-template-columns:260px minmax(0,1fr);align-items:center;gap:16px 24px}
-  .dev-ctl{justify-content:flex-start;gap:12px 24px}
+  .stage{grid-template-columns:238px 54px minmax(0,1fr);gap:20px 14px}
+  .dev-col{grid-column:1/-1;grid-template-columns:auto auto;align-items:center;justify-content:start;gap:14px 28px}
+  #use{width:116px;height:116px;font-size:15px}
+  .dev-ctl{grid-auto-flow:column;align-items:center;gap:12px 24px}
   .link p{display:none}
 }
 @media(max-width:900px){
@@ -232,16 +225,17 @@ details li{margin:0 0 8px}
   .intro{grid-template-columns:minmax(0,1fr)}
   .photo{order:-1;width:104px}
   .stage{grid-template-columns:minmax(0,1fr);gap:14px}
-  .dev-col{grid-template-columns:minmax(0,1fr)}
+  .dev-col{grid-template-columns:auto 1fr;gap:8px 22px}
+  .dev-ctl{grid-auto-flow:row;gap:8px}
   .phone{border-radius:20px}
   .scr{border-radius:12px}
   .atak-map{height:122px}
   #log{height:120px}
-  .map .tag{transform:scale(1.35)}
+  .map .tag{transform:scale(1.2)}
   .mk:not(:nth-last-child(2)) .tag{display:none}
   .link{height:40px}
   .link svg{transform:rotate(90deg);width:40px;height:40px;margin:0 auto;display:block}
-  .wt-sub,.wt-tabs{display:none}
+  .wt-sub{display:none}
   .base{margin:0 -6px}
   .nav nav{gap:0 16px}
   .nav a{font-size:15px}
@@ -267,37 +261,11 @@ details li{margin:0 0 8px}
       <img class="photo" src="headshot.jpg" width="172" height="172" alt="Nick Sulewsky">
     </div>
 
-    <div class="stage" role="group" aria-label="Terminal Link interactive simulation: handheld counter-UAS device to ATAK-CIV Android phone to WinTAK command post map">
-      <!-- 1. Handheld C-UAS Device -->
+    <div class="sim-banner"><span class="sim-pill">Simulation</span><span>Interactive demo on fictional terrain — not live tactical data</span></div>
+    <div class="stage" role="group" aria-label="Terminal Link simulation: counter-drone device action to ATAK-CIV Android phone to WinTAK command post map">
+      <!-- 1. Controls -->
       <div class="dev-col">
-        <div class="cuas">
-          <div class="cuas-top"><span>Handheld C-UAS</span><span class="bt-pill"><i></i>BT Auto</span></div>
-          <svg class="cuas-svg" id="cuasSvg" viewBox="0 0 210 104" role="img" aria-label="Simulated handheld counter-UAS device with trigger">
-            <!-- RF emitter waves -->
-            <g class="pulse" fill="none" stroke="#ff6b63" stroke-width="2.2" stroke-linecap="round">
-              <path d="M180 26 A18 18 0 0 1 180 54"/>
-              <path d="M188 18 A28 28 0 0 1 188 62" stroke-opacity=".75"/>
-              <path d="M196 10 A38 38 0 0 1 196 70" stroke-opacity=".45"/>
-            </g>
-            <!-- Body / Directional Antenna Shroud -->
-            <rect x="20" y="24" width="102" height="32" rx="6" fill="#232d28" stroke="#53685e" stroke-width="1.6"/>
-            <path d="M122 22 L170 16 L174 20 L174 60 L170 64 L122 58 Z" fill="#1b2420" stroke="#53685e" stroke-width="1.6"/>
-            <line x1="136" y1="22" x2="136" y2="58" stroke="#3b4d44" stroke-width="1.4"/>
-            <line x1="152" y1="20" x2="152" y2="60" stroke="#3b4d44" stroke-width="1.4"/>
-            <!-- Top rail & optic -->
-            <rect x="34" y="18" width="76" height="6" rx="2" fill="#324039"/>
-            <rect x="52" y="10" width="24" height="8" rx="2" fill="#18201d" stroke="#53685e" stroke-width="1.2"/>
-            <!-- Status LEDs -->
-            <circle cx="34" cy="36" r="2.8" fill="#38d399"/>
-            <circle cx="44" cy="36" r="2.8" fill="#5c9cf0"/>
-            <!-- Pistol grip & trigger guard -->
-            <path d="M44 56 L66 56 L58 94 L38 92 Z" fill="#1d2622" stroke="#53685e" stroke-width="1.6"/>
-            <path d="M66 56 L86 56 L82 72 L62 72" fill="none" stroke="#53685e" stroke-width="1.6"/>
-            <!-- Red Trigger -->
-            <path d="M68 58 L75 58 L72 69 L66 68 Z" fill="#e0352b"/>
-          </svg>
-          <button id="use" type="button">Pull trigger</button>
-        </div>
+        <button id="use" type="button">Use the device</button>
         <div class="dev-ctl">
           <button id="rf" type="button" role="switch" aria-checked="true"><i></i><span>Radio on</span></button>
           <button id="again" type="button">Start over</button>
@@ -311,7 +279,7 @@ details li{margin:0 0 8px}
             <span class="app">ATAK-CIV 5.8</span>
             <span class="atak-badges">
               <span class="pill-tl">TL</span>
-              <span class="pill-rf" id="rfPill">RF ON</span>
+              <span class="pill-rf" id="rfPill">Radio on</span>
             </span>
           </div>
           <div class="atak-map">
@@ -319,7 +287,7 @@ details li{margin:0 0 8px}
             <svg id="miniOver" viewBox="0 0 420 280" aria-hidden="true"></svg>
             <div class="atak-toast" id="toast" aria-hidden="true"></div>
           </div>
-          <div class="tl-head"><span>TERMINAL LINK</span><span class="safe">0 FIRE AUTH</span></div>
+          <div class="tl-head"><span>TERMINAL LINK</span><span class="safe">No fire control</span></div>
           <ul id="log"></ul>
         </div>
       </div>
@@ -327,31 +295,31 @@ details li{margin:0 0 8px}
       <!-- 3. Direct Local Network Link -->
       <div class="link">
         <svg id="sig" viewBox="0 0 120 120" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg>
-        <p id="air">CoT · Direct LAN</p>
+        <p id="air">Direct local network</p>
       </div>
 
       <!-- 4. WinTAK Desktop -->
       <div class="lap">
         <div class="lid">
           <div class="wt-title">
-            <span class="wt-left"><i class="wt-dot"></i><span>WinTAK · Command Post COP</span></span>
+            <span class="wt-left"><i class="wt-dot"></i><span>WinTAK · Command Post Map</span></span>
             <span id="cnt">0 reports</span>
           </div>
           <div class="wt-bar">
-            <span class="wt-tabs"><span class="on">Map</span><span>CoT Feed</span><span>Overlays</span></span>
+            <span>Map view</span>
             <span class="wt-sub">Standard CoT · No custom decoder</span>
           </div>
           <div class="map">
             <canvas id="big" width="960" height="600" aria-hidden="true"></canvas>
-            <svg id="over" viewBox="0 0 640 400" role="img" aria-label="WinTAK terrain map showing patrol position and automatically received hostile-UAS markers"></svg>
-            <div class="cot-card" id="cotCard">Waiting for automatic CoT report from ATAK…</div>
+            <svg id="over" viewBox="0 0 640 400" role="img" aria-label="WinTAK terrain map showing patrol position and automatically received hostile-drone markers"></svg>
           </div>
+          <div class="cot-card" id="cotCard">Waiting for automatic report from ATAK…</div>
         </div>
         <div class="base"></div>
       </div>
     </div>
 
-    <p class="say" id="say" aria-live="polite">Pull the trigger on the C-UAS device. ATAK reports it to WinTAK automatically—no typing.</p>
+    <p class="say" id="say" aria-live="polite">Press "Use the device." ATAK reports it to WinTAK automatically—no typing.</p>
     <p class="note">Simulation of Terminal Link on made-up terrain (no real grids or callsigns). In the September 2026 bench test, a Bluetooth game controller stood in for the handheld device, and an automatic Cursor-on-Target report from ATAK-CIV on Android appeared in WinTAK on a separate computer over a direct local network connection. TASG work is off duty and in a private capacity; it does not represent the U.S. Army or DoD.</p>
   </div>
 </header>
@@ -373,7 +341,7 @@ details li{margin:0 0 8px}
     </div>
     <ul>
       <li><b>It never fires anything</b>There are no arm, aim or fire functions. The operator works the device by hand.</li>
-      <li><b>Radio silence wins</b>With RF OFF, reports are written locally and held on the phone. They send when the radio comes back on.</li>
+      <li><b>Radio silence wins</b>With Radio off, reports are written locally and held on the phone. They send when the radio comes back on.</li>
       <li><b>Checked beyond normal testing</b>Two TLA+ formal models found five design bugs the tests had missed. Each was fixed and checked again.</li>
     </ul>
   </div>
@@ -384,7 +352,7 @@ details li{margin:0 0 8px}
     <li>October to November<b>Stress tested</b>Formal modeling, then a radio-silence test on the phone.</li>
     <li>Now<b>Packaged for handoff</b>Source, documents and evidence, ready for another team.</li>
   </ol>
-  <p class="stat"><b>Where it stands:</b> a bench prototype. The trigger was simulated with a Bluetooth game controller. It hasn't been connected to real counter-drone hardware or tested in the field.</p>
+  <p class="stat"><b>Where it stands:</b> a bench prototype. A Bluetooth game controller stood in for the handheld device. It hasn't been connected to real counter-drone hardware or tested in the field.</p>
   <details><summary>More on how I built and tested it</summary><ul>
     <li>Planted faults in the safety-critical code on purpose, to prove the tests would catch them.</li>
     <li>Kept an evidence package engineers can audit: test logs, static checks, known limitations and a software bill of materials.</li>
@@ -469,9 +437,9 @@ const paintRelief=()=>{const w=rel.clientWidth,h=rel.clientHeight;if(!w||!h)retu
 paintRelief();
 new ResizeObserver(paintRelief).observe(rel);
 
-/* Terminal Link simulation: C-UAS trigger -> ATAK-CIV -> Direct LAN -> WinTAK */
+/* Terminal Link simulation: Use device -> ATAK-CIV -> Direct local network -> WinTAK */
 const stops=[[118,296],[208,248],[302,220],[396,246],[478,192]];
-const times=['14:02Z','14:09Z','14:15Z','14:26Z','14:31Z'];
+const times=['14:02','14:09','14:15','14:26','14:31'];
 let radio=true,ev=[],run=0,toastTimer=0;
 
 const showToast=(msg,isHeld)=>{
@@ -482,14 +450,14 @@ const showToast=(msg,isHeld)=>{
   toastTimer=setTimeout(()=>t.classList.remove('show'),2400);
 };
 
-/* MIL-STD-2525 style Hostile UAS diamond + 100m accuracy ring */
+/* MIL-STD-2525 style Hostile drone diamond + accuracy ring */
 const mark=(x,y,label,up,small)=>{
-  const r=small?26:32,d=small?9:11;
+  const r=small?26:30,d=small?9:11;
   return `<g class="mk" transform="translate(${x} ${y})"><g>
     <circle r="${r}" fill="#e0352b" fill-opacity=".14" stroke="#ff6b63" stroke-width="1.5" stroke-dasharray="4 3"/>
     <rect x="${-d}" y="${-d}" width="${d*2}" height="${d*2}" transform="rotate(45)" fill="#d92920" stroke="#fff" stroke-width="2"/>
     <path d="M-5 1 L0 -3 L5 1 M-3 3 L3 3" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/>
-    ${label?`<g transform="translate(0 ${up<0?-42:50})"><g class="tag"><rect x="-56" y="-16" width="112" height="22" rx="4" fill="#09110d" stroke="#314a3e" stroke-width="1"/><text text-anchor="middle" y="-1" font-size="11.5" font-weight="600" fill="#fff" font-family="JetBrains Mono,monospace">${label}</text></g></g>`:''}
+    ${label?`<g transform="translate(0 ${up<0?-40:48})"><g class="tag"><rect x="-74" y="-16" width="148" height="22" rx="4" fill="#09110d" stroke="#314a3e" stroke-width="1"/><text text-anchor="middle" y="-1" font-size="11" font-weight="600" fill="#fff" font-family="JetBrains Mono,monospace">${label}</text></g></g>`:''}
   </g></g>`;
 };
 
@@ -511,19 +479,19 @@ const drawMap=()=>{
   const l=k<0?stops[0]:z?[(a[0]+z[0])/2,(a[1]+z[1])/2]:[526,172];
   $('over').innerHTML=
     `<polyline points="${stops.map(p=>p.join()).join(' ')}" fill="none" stroke="#1e4d88" stroke-width="3" stroke-dasharray="3 8" stroke-linecap="round"/>`+
-    got.map(e=>mark(stops[e.i][0],stops[e.i][1],`H-UAS ${times[e.i]}`,e.i%2?1:-1,0)).join('')+
+    got.map(e=>mark(stops[e.i][0],stops[e.i][1],`Hostile drone, ${times[e.i]}`,e.i%2?1:-1,0)).join('')+
     `<g transform="translate(${l[0]} ${l[1]})"><circle r="7" fill="#2f7be0" stroke="#fff" stroke-width="2.5"/></g>`;
   $('cnt').textContent=got.length+(got.length===1?' report':' reports');
   const latest=got[got.length-1];
   $('cotCard').innerHTML=latest
-    ? `<strong>AUTO CoT · H-UAS ${times[latest.i]}</strong> · Reported automatically (no typing)`
-    : 'Waiting for automatic CoT report from ATAK…';
+    ? `<strong>Hostile drone · ${times[latest.i]}</strong> · Reported automatically (no typing)`
+    : 'Waiting for automatic report from ATAK…';
 };
 
 const drawLog=()=>{
   $('log').innerHTML=ev.length
-    ? ev.slice(-4).reverse().map(e=>`<li><b>H-UAS ${times[e.i]}</b><span class="${e.s==='sent'?'sent':'held'}">${e.s==='sent'?'SENT':e.s==='held'?'HELD':'TX…'}</span></li>`).join('')
-    : '<li><span>No events logged</span></li>';
+    ? ev.slice(-4).reverse().map(e=>`<li><b>Hostile drone, ${times[e.i]}</b><span class="${e.s==='sent'?'sent':'held'}">${e.s==='sent'?'Sent':e.s==='held'?'Held':'Sending…'}</span></li>`).join('')
+    : '<li><span>No reports yet</span></li>';
 };
 
 const drawSig=go=>{
@@ -535,20 +503,20 @@ const drawSig=go=>{
   const a=$('sig').querySelector('animate');
   if(a)a.beginElement();
   const air=$('air');
-  air.textContent=radio?'CoT · Direct LAN':'RF OFF · 0 TX';
+  air.textContent=radio?'Direct local network':'Radio off';
   air.className=radio?'':'off';
   const pill=$('rfPill');
-  pill.textContent=radio?'RF ON':'RF OFF';
+  pill.textContent=radio?'Radio on':'Radio off';
   pill.className='pill-rf'+(radio?'':' off');
 };
 
 const say=t=>{
   const h=ev.filter(e=>e.s==='held').length;
   $('say').textContent=t||(h
-    ? `RF OFF: ${h} ${h===1?'report':'reports'} saved locally on ATAK. Zero transmissions until RF returns.`
+    ? `Radio off: ${h} ${h===1?'report':'reports'} saved locally on ATAK. Nothing is transmitted until the radio is back on.`
     : ev.length===5
-      ? 'All 5 engagements reached WinTAK automatically. Nobody typed a word.'
-      : 'Delivered to WinTAK. The command post sees the hostile-UAS marker immediately—no typing.');
+      ? 'All 5 reports reached WinTAK automatically. Nobody typed a word.'
+      : 'Delivered to WinTAK. The command post sees the hostile-drone marker—no typing.');
 };
 
 const send=(e,wait)=>{
@@ -564,34 +532,29 @@ const send=(e,wait)=>{
       drawLog();
       drawMap();
       drawSig();
-      showToast(`CoT sent · H-UAS ${times[e.i]}`,false);
+      showToast(`Sent · Hostile drone, ${times[e.i]}`,false);
       say();
     },calm?0:680);
   },wait);
 };
 
-const fireDevice=()=>{
+const useDevice=()=>{
   if(ev.length>=5)return;
-  const svg=$('cuasSvg');
-  svg.classList.remove('firing');
-  void svg.offsetWidth;
-  svg.classList.add('firing');
   const e={i:ev.length,s:'held'};
   ev.push(e);
   drawMini();
   if(radio){
-    say('Trigger pulled → Bluetooth event to ATAK → sending CoT…');
+    say('Device used → ATAK sends the report automatically…');
     send(e,0);
   }else{
     drawLog();
-    showToast(`RF OFF · Held locally (${ev.filter(x=>x.s==='held').length})`,true);
+    showToast(`Radio off · Held locally (${ev.filter(x=>x.s==='held').length})`,true);
     say();
   }
   $('use').disabled=ev.length>=5;
 };
 
-$('use').onclick=fireDevice;
-$('cuasSvg').onclick=fireDevice;
+$('use').onclick=useDevice;
 
 $('rf').onclick=()=>{
   radio=!radio;
@@ -605,10 +568,10 @@ $('rf').onclick=()=>{
   drawSig();
   const h=ev.filter(e=>e.s==='held');
   if(radio&&h.length){
-    say('Radio back on. ATAK is releasing held reports to WinTAK automatically.');
+    say('Radio back on. ATAK is sending held reports to WinTAK automatically.');
     h.forEach((e,i)=>send(e,i*780));
   }else{
-    say(radio?'Radio on. Trigger pulls report straight to WinTAK.':'Radio off (EMCON). Pull the trigger—ATAK holds the report locally with zero transmission.');
+    say(radio?'Radio on. Using the device reports straight to WinTAK.':'Radio off. Press "Use the device"—ATAK holds the report locally with no transmission.');
   }
 };
 
@@ -624,7 +587,7 @@ const reset=()=>{
   drawMini();
   drawMap();
   drawSig();
-  say('Pull the trigger on the C-UAS device. ATAK reports it to WinTAK automatically—no typing.');
+  say('Press "Use the device." ATAK reports it to WinTAK automatically—no typing.');
 };
 $('again').onclick=reset;
 reset();
@@ -656,5 +619,6 @@ const jobs=[
 $('jobs').innerHTML=jobs.map(j=>`<div class="job"><time>${j[0]}</time><div><h3>${j[1]}</h3><small>${j[2]}</small><p>${j[3]}</p></div></div>`).join('');
 }
 </script>
+<script data-goatcounter="https://tasgdefense.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
