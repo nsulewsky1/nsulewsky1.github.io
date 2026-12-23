@@ -65,9 +65,13 @@ button{font:600 15px/1.2 Inter,sans-serif;min-height:44px;cursor:pointer}
 .act a.pri{background:var(--lime);color:var(--g);border-color:var(--lime)}
 .act a:hover{background:#fff;color:var(--g)}
 
-/* Terminal Link Interactive Stage */
+/* Terminal Link Real Lab Proof Stage */
 .sim-banner{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 14px;font-size:14px;color:var(--lime)}
 .sim-pill{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--lime);color:var(--g);font:700 12px/1.2 var(--mono);letter-spacing:.05em;text-transform:uppercase}
+.proof-card{background:#0b1713;border:1px solid rgba(216,240,194,.26);border-radius:14px;padding:16px;box-shadow:0 22px 44px rgba(0,0,0,.42)}
+.proof-video{width:100%;aspect-ratio:16/9;display:block;border-radius:9px;background:#050a08;border:1px solid rgba(255,255,255,.1);max-height:540px}
+.proof-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.proof-chips span{font:600 12px/1.2 var(--mono);color:#d8f0c2;background:rgba(216,240,194,.1);border:1px solid rgba(216,240,194,.24);padding:5px 10px;border-radius:6px}
 .stage{display:grid;grid-template-columns:196px 242px minmax(52px,84px) minmax(0,1fr);gap:0 18px;align-items:center}
 .dev-col{display:grid;gap:14px;justify-items:start;align-content:center}
 #use{width:152px;height:152px;border-radius:50%;border:0;background:radial-gradient(circle at 38% 30%,#f3685f,#d92c22 62%,#b3211a);color:#fff;font-size:17px;font-weight:700;padding:12px;box-shadow:0 0 0 9px #0a2b22,0 0 0 11px rgba(216,240,194,.35),0 16px 26px rgba(0,0,0,.35);margin:10px 0 6px 10px;transition:transform .12s,filter .15s}
@@ -261,66 +265,20 @@ details li{margin:0 0 8px}
       <img class="photo" src="headshot.jpg" width="172" height="172" alt="Nick Sulewsky">
     </div>
 
-    <div class="sim-banner"><span class="sim-pill">Simulation</span><span>Interactive demo on fictional terrain — not live tactical data</span></div>
-    <div class="stage" role="group" aria-label="Terminal Link simulation: counter-drone device action to ATAK-CIV Android phone to WinTAK command post map">
-      <!-- 1. Controls -->
-      <div class="dev-col">
-        <button id="use" type="button">Use the device</button>
-        <div class="dev-ctl">
-          <button id="rf" type="button" role="switch" aria-checked="true"><i></i><span>Radio on</span></button>
-          <button id="again" type="button">Start over</button>
-        </div>
-      </div>
-
-      <!-- 2. ATAK-CIV 5.8 Android Phone -->
-      <div class="phone">
-        <div class="scr">
-          <div class="atak-hud">
-            <span class="app">ATAK-CIV 5.8</span>
-            <span class="atak-badges">
-              <span class="pill-tl">TL</span>
-              <span class="pill-rf" id="rfPill">Radio on</span>
-            </span>
-          </div>
-          <div class="atak-map">
-            <canvas id="mini" width="420" height="280" aria-hidden="true"></canvas>
-            <svg id="miniOver" viewBox="0 0 420 280" aria-hidden="true"></svg>
-            <div class="atak-toast" id="toast" aria-hidden="true"></div>
-          </div>
-          <div class="tl-head"><span>TERMINAL LINK</span><span class="safe">No fire control</span></div>
-          <ul id="log"></ul>
-        </div>
-      </div>
-
-      <!-- 3. Direct Local Network Link -->
-      <div class="link">
-        <svg id="sig" viewBox="0 0 120 120" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg>
-        <p id="air">Direct local network</p>
-      </div>
-
-      <!-- 4. WinTAK Desktop -->
-      <div class="lap">
-        <div class="lid">
-          <div class="wt-title">
-            <span class="wt-left"><i class="wt-dot"></i><span>WinTAK · Command Post Map</span></span>
-            <span id="cnt">0 reports</span>
-          </div>
-          <div class="wt-bar">
-            <span>Map view</span>
-            <span class="wt-sub">Standard CoT · No custom decoder</span>
-          </div>
-          <div class="map">
-            <canvas id="big" width="960" height="600" aria-hidden="true"></canvas>
-            <svg id="over" viewBox="0 0 640 400" role="img" aria-label="WinTAK terrain map showing patrol position and automatically received hostile-drone markers"></svg>
-          </div>
-          <div class="cot-card" id="cotCard">Waiting for automatic report from ATAK…</div>
-        </div>
-        <div class="base"></div>
+    <div class="sim-banner"><span class="sim-pill">Lab Proof · v1.9.3</span><span>Sanitized 25-second excerpt from a December 2026 exercise on Android + official TAK Server 5.9 (mTLS) + WinTAK 5.8</span></div>
+    <div class="proof-card">
+      <video class="proof-video" controls playsinline muted preload="metadata" aria-label="Sanitized 25-second Terminal Link v1.9.3 lab exercise excerpt showing report submission, after-contact SALUTE selection, offline RF-OFF hold and resume, and WinTAK remarks readout.">
+        <source src="Terminal_Link_Exercise_Excerpt.mp4" type="video/mp4">
+        Your browser does not support embedded video. <a href="Terminal_Link_Exercise_Excerpt.mp4">Download the 25-second lab excerpt (MP4)</a>.
+      </video>
+      <div class="proof-chips">
+        <span>Standalone Android/ATAK-free Java core</span>
+        <span>Zero fire-control path</span>
+        <span>Official TAK Server 5.9 (mTLS) &rarr; WinTAK 5.8</span>
+        <span>SHA-256 JSONL export</span>
       </div>
     </div>
-
-    <p class="say" id="say" aria-live="polite">Press "Use the device." ATAK reports it to WinTAK automatically—no typing.</p>
-    <p class="note">Simulation of Terminal Link on made-up terrain (no real grids or callsigns). In the September 2026 bench test, a Bluetooth game controller stood in for the handheld device, and an automatic Cursor-on-Target report from ATAK-CIV on Android appeared in WinTAK on a separate computer over a direct local network connection. TASG work is off duty and in a private capacity; it does not represent the U.S. Army or DoD.</p>
+    <p class="note">Sanitized excerpt (maps, coordinates, and callsigns omitted) from a private, off-duty founder lab exercise in December 2026. Shows the real Terminal Link v1.9.3 Android UI submitting an exercise engagement, capturing a 2-tap after-contact SALUTE update, holding locally under RF OFF, resuming submission, and displaying the remarks in unmodified WinTAK 5.8. TASG work is off duty and in a private capacity; it does not represent, and is not endorsed by, the U.S. Army or DoD.</p>
   </div>
 </header>
 
@@ -336,8 +294,8 @@ details li{margin:0 0 8px}
   <h2>Terminal Link reports a drone defense the moment it happens</h2>
   <div class="two">
     <div>
-      <p>When a soldier uses a handheld counter-drone device, nothing reaches the tactical map unless someone stops to type a report. Nobody in contact stops to type. Terminal Link is a report-only TAK engagement-reporting prototype, built on a standalone Android core kept separate from the TAK SDK, that sends the report for them. A buyer can build, sign and port it for military ATAK under its own TAK SDK license.</p>
-      <p>I owned it from start to finish: the requirements, the safety limits, the hardware testing and the handoff package. I directed AI coding tools through 40+ release candidates and ran key builds on my own Android phone.</p>
+      <p>When a soldier uses a handheld counter-drone device, nothing reaches the tactical map unless someone stops to type a report. Nobody in contact stops to type. Terminal Link is a report-only TAK engagement-reporting prototype, built on a standalone Android/ATAK-free Java core kept separate from the TAK SDK, that sends the report for them. A buyer can build, sign and port it for ATAK-MIL under its own TAK SDK license.</p>
+      <p>I owned it from start to finish: the requirements, the safety limits, the verification and the handoff package. I directed AI coding tools through 40+ release candidates to v1.9.3 and ran key builds on my own Android phone.</p>
     </div>
     <ul>
       <li><b>It never fires anything</b>There are no arm, aim or fire functions. The operator works the device by hand.</li>
@@ -347,12 +305,12 @@ details li{margin:0 0 8px}
   </div>
   <ol class="path">
     <li>Summer 2026<b>Defined the gap</b>Counter-drone use left no automatic record on the map.</li>
-    <li>September 12<b>Running on a phone</b>Loaded inside ATAK-CIV on Android.</li>
-    <li>September 19<b>Phone to computer</b>A report from the phone appeared in WinTAK over a direct local network. Filmed.</li>
-    <li>October to November<b>Stress tested</b>Formal modeling, then a radio-silence test on the phone.</li>
-    <li>Now<b>Packaged for handoff</b>Source, documents and evidence, ready for another team.</li>
+    <li>September 2026<b>Phone to WinTAK</b>Loaded on Android and verified cross-client CoT delivery to unmodified WinTAK.</li>
+    <li>October to November<b>Formal verification</b>Two TLA+ models, 518 automated Java core checks, and offline hold/resume testing.</li>
+    <li>December 2026<b>TAK Server 5.9 + export</b>Ran v1.9.3 over mTLS through official TAK Server 5.9 to WinTAK 5.8 and verified SHA-256 JSONL corpus export on Android 17.</li>
+    <li>Now<b>Frozen for evaluation</b>Complete v1.9.3 source, SBOM, manifests and documentation ready for independent buyer review.</li>
   </ol>
-  <p class="stat"><b>Where it stands:</b> a bench prototype. A Bluetooth game controller stood in for the handheld device. It hasn't been connected to real counter-drone hardware or tested in the field.</p>
+  <p class="stat"><b>Where it stands:</b> working developer-lab prototype (v1.9.3), demonstrated on ATAK-CIV 5.8 through official TAK Server 5.9 to WinTAK 5.8. Physical BLE hardware, ATAK-MIL signing, and independent third-party evaluation remain open.</p>
   <details><summary>More on how I built and tested it</summary><ul>
     <li>Planted faults in the safety-critical code on purpose, to prove the tests would catch them.</li>
     <li>Kept an evidence package engineers can audit: test logs, static checks, known limitations and a software bill of materials.</li>
@@ -429,168 +387,10 @@ const terrain=(cv,x0,y0,x1,y1,mode)=>{
     const sh=Math.max(.6,Math.min(1.3,1+((r-a)*W/(x1-x0)+(b-a)*H/(y1-y0))*.075)),k=major?.66:edge?.83:1;
     for(let z=0;z<3;z++)d[p+z]=(lo[z]+(hi[z]-lo[z])*t)*sh*k;d[p+3]=255}
   c.putImageData(im,0,0)};
-terrain($('big'),0,0,1,1);
-terrain($('mini'),.16,.24,.78,.88);
-
 const rel=$('relief');
 const paintRelief=()=>{const w=rel.clientWidth,h=rel.clientHeight;if(!w||!h)return;rel.width=w;rel.height=h;terrain(rel,-.1,-.1,-.1+w/900,-.1+h/900,1)};
 paintRelief();
 new ResizeObserver(paintRelief).observe(rel);
-
-/* Terminal Link simulation: Use device -> ATAK-CIV -> Direct local network -> WinTAK */
-const stops=[[118,296],[208,248],[302,220],[396,246],[478,192]];
-const times=['14:02','14:09','14:15','14:26','14:31'];
-let radio=true,ev=[],run=0,toastTimer=0;
-
-const showToast=(msg,isHeld)=>{
-  const t=$('toast');
-  t.textContent=msg;
-  t.className='atak-toast show'+(isHeld?' held':'');
-  clearTimeout(toastTimer);
-  toastTimer=setTimeout(()=>t.classList.remove('show'),2400);
-};
-
-/* MIL-STD-2525 style Hostile drone diamond + accuracy ring */
-const mark=(x,y,label,up,small)=>{
-  const r=small?26:30,d=small?9:11;
-  return `<g class="mk" transform="translate(${x} ${y})"><g>
-    <circle r="${r}" fill="#e0352b" fill-opacity=".14" stroke="#ff6b63" stroke-width="1.5" stroke-dasharray="4 3"/>
-    <rect x="${-d}" y="${-d}" width="${d*2}" height="${d*2}" transform="rotate(45)" fill="#d92920" stroke="#fff" stroke-width="2"/>
-    <path d="M-5 1 L0 -3 L5 1 M-3 3 L3 3" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/>
-    ${label?`<g transform="translate(0 ${up<0?-40:48})"><g class="tag"><rect x="-74" y="-16" width="148" height="22" rx="4" fill="#09110d" stroke="#314a3e" stroke-width="1"/><text text-anchor="middle" y="-1" font-size="11" font-weight="600" fill="#fff" font-family="JetBrains Mono,monospace">${label}</text></g></g>`:''}
-  </g></g>`;
-};
-
-const drawMini=()=>{
-  const last=ev[ev.length-1];
-  const px=210,py=146;
-  const self=`<g transform="translate(${px} ${py})">
-    <path d="M0 0 L-22 -42 A46 46 0 0 1 22 -42 Z" fill="#5c9cf0" fill-opacity=".22"/>
-    <circle r="9" fill="#2f7be0" stroke="#fff" stroke-width="3"/>
-  </g>`;
-  const hit=last?mark(px,py-4,'',-1,1):'';
-  $('miniOver').innerHTML=self+hit;
-};
-
-const drawMap=()=>{
-  const got=ev.filter(e=>e.s==='sent');
-  const k=got.length?Math.max(...got.map(e=>e.i)):-1;
-  const a=stops[Math.max(k,0)],z=stops[k+1];
-  const l=k<0?stops[0]:z?[(a[0]+z[0])/2,(a[1]+z[1])/2]:[526,172];
-  $('over').innerHTML=
-    `<polyline points="${stops.map(p=>p.join()).join(' ')}" fill="none" stroke="#1e4d88" stroke-width="3" stroke-dasharray="3 8" stroke-linecap="round"/>`+
-    got.map(e=>mark(stops[e.i][0],stops[e.i][1],`Hostile drone, ${times[e.i]}`,e.i%2?1:-1,0)).join('')+
-    `<g transform="translate(${l[0]} ${l[1]})"><circle r="7" fill="#2f7be0" stroke="#fff" stroke-width="2.5"/></g>`;
-  $('cnt').textContent=got.length+(got.length===1?' report':' reports');
-  const latest=got[got.length-1];
-  $('cotCard').innerHTML=latest
-    ? `<strong>Hostile drone · ${times[latest.i]}</strong> · Reported automatically (no typing)`
-    : 'Waiting for automatic report from ATAK…';
-};
-
-const drawLog=()=>{
-  $('log').innerHTML=ev.length
-    ? ev.slice(-4).reverse().map(e=>`<li><b>Hostile drone, ${times[e.i]}</b><span class="${e.s==='sent'?'sent':'held'}">${e.s==='sent'?'Sent':e.s==='held'?'Held':'Sending…'}</span></li>`).join('')
-    : '<li><span>No reports yet</span></li>';
-};
-
-const drawSig=go=>{
-  const c=radio?'#d8f0c2':'#8c6b32';
-  $('sig').innerHTML=
-    `<line x1="0" y1="60" x2="120" y2="60" stroke="${c}" stroke-width="4.5" stroke-linecap="round" ${radio?'':'stroke-dasharray="3 12"'}/>`+
-    (radio?'':'<path d="M48 48L72 72M72 48L48 72" stroke="#ffc46b" stroke-width="5.5" stroke-linecap="round"/>')+
-    (go&&radio&&!calm?'<circle r="8" cy="60" fill="#fff"><animate attributeName="cx" from="0" to="120" dur=".65s" fill="freeze" begin="indefinite"/></circle>':'');
-  const a=$('sig').querySelector('animate');
-  if(a)a.beginElement();
-  const air=$('air');
-  air.textContent=radio?'Direct local network':'Radio off';
-  air.className=radio?'':'off';
-  const pill=$('rfPill');
-  pill.textContent=radio?'Radio on':'Radio off';
-  pill.className='pill-rf'+(radio?'':' off');
-};
-
-const say=t=>{
-  const h=ev.filter(e=>e.s==='held').length;
-  $('say').textContent=t||(h
-    ? `Radio off: ${h} ${h===1?'report':'reports'} saved locally on ATAK. Nothing is transmitted until the radio is back on.`
-    : ev.length===5
-      ? 'All 5 reports reached WinTAK automatically. Nobody typed a word.'
-      : 'Delivered to WinTAK. The command post sees the hostile-drone marker—no typing.');
-};
-
-const send=(e,wait)=>{
-  const r=run;
-  e.s='sending';
-  drawLog();
-  setTimeout(()=>{
-    if(r!==run||!radio){if(e.s==='sending')e.s='held';drawLog();return}
-    drawSig(1);
-    setTimeout(()=>{
-      if(r!==run||!radio){if(e.s==='sending')e.s='held';drawLog();return}
-      e.s='sent';
-      drawLog();
-      drawMap();
-      drawSig();
-      showToast(`Sent · Hostile drone, ${times[e.i]}`,false);
-      say();
-    },calm?0:680);
-  },wait);
-};
-
-const useDevice=()=>{
-  if(ev.length>=5)return;
-  const e={i:ev.length,s:'held'};
-  ev.push(e);
-  drawMini();
-  if(radio){
-    say('Device used → ATAK sends the report automatically…');
-    send(e,0);
-  }else{
-    drawLog();
-    showToast(`Radio off · Held locally (${ev.filter(x=>x.s==='held').length})`,true);
-    say();
-  }
-  $('use').disabled=ev.length>=5;
-};
-
-$('use').onclick=useDevice;
-
-$('rf').onclick=()=>{
-  radio=!radio;
-  $('rf').setAttribute('aria-checked',radio);
-  $('rf').lastElementChild.textContent=radio?'Radio on':'Radio off';
-  if(!radio){
-    run++;
-    ev.forEach(e=>{if(e.s==='sending')e.s='held'});
-    drawLog();
-  }
-  drawSig();
-  const h=ev.filter(e=>e.s==='held');
-  if(radio&&h.length){
-    say('Radio back on. ATAK is sending held reports to WinTAK automatically.');
-    h.forEach((e,i)=>send(e,i*780));
-  }else{
-    say(radio?'Radio on. Using the device reports straight to WinTAK.':'Radio off. Press "Use the device"—ATAK holds the report locally with no transmission.');
-  }
-};
-
-const reset=()=>{
-  run++;
-  ev=[];
-  radio=true;
-  $('rf').setAttribute('aria-checked',true);
-  $('rf').lastElementChild.textContent='Radio on';
-  $('use').disabled=false;
-  $('toast').classList.remove('show');
-  drawLog();
-  drawMini();
-  drawMap();
-  drawSig();
-  say('Press "Use the device." ATAK reports it to WinTAK automatically—no typing.');
-};
-$('again').onclick=reset;
-reset();
 
 /* Terminal Guard example: thresholds match the library's example policy (10 min, 1 h, 4 h) */
 const acts=[['Read the logs','allow','allow','allow','deny'],['Restart a failed service','allow','allow','ask','deny'],['Install an update','ask','ask','deny','deny'],['Delete data','ask','deny','deny','deny']];
@@ -610,7 +410,7 @@ guard();
 
 /* Experience */
 const jobs=[
-['Jul 2026 to present','Founder','Terminal Applied Solutions Group, LLC (TASG), off duty','Own product vision, requirements and testing for the projects above. Set up the company and led outreach to defense firms on licensing and technology transfer.'],
+['Jul 2026 to present','Founder','Terminal Applied Solutions Group, LLC (TASG), off duty','Own product vision, requirements and testing for the projects above. Set up the company and prepared technical evaluation packages for licensing and technology transfer.'],
 ['Apr 2026 to present','First Sergeant, senior operations manager','Officer Training Battery, 1st Battalion, 30th Field Artillery, Fort Sill','Run daily operations for 85 cadre across eight overlapping officer courses. Taught about 120 instructors, officers and NCOs to use generative AI. Helped draft FY28 course-scheduling options for the Field Artillery Proponent Office.'],
 ['Mar 2025 to Mar 2026','Senior fire support NCO and battalion JTAC program manager','1st Battalion, 3rd Special Forces Group (Airborne), Fort Bragg','Kept every controller qualified and passed a U.S. Special Operations Command records review with zero deficiencies. Planned and ran five live close air support events in four states. Built a virtual training scenario the Group adopted as its standard.'],
 ['Mar 2022 to Mar 2025','Military advisor, then First Sergeant','1st Security Force Assistance Brigade, Fort Benning','Led a 30-person team that trained 200+ Ecuadorian and Honduran military leaders. As First Sergeant for the final seven months, closed out $40M+ in equipment with zero losses.'],
