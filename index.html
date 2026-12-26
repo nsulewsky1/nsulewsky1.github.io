@@ -4,15 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0f3d30">
-<title>Nick Sulewsky — Defense Tech Portfolio</title>
-<meta name="description" content="U.S. Army First Sergeant and former special operations JTAC. Founder of TASG. Case studies in ATAK counter-UAS software (Terminal Link), a TRL 2 counter-drone net concept (SNARE), and AI agent safety (Terminal Guard).">
-<meta property="og:title" content="Nick Sulewsky — Defense Tech Portfolio">
+<title>Nick Sulewsky | Defense Tech Portfolio</title>
+<meta name="description" content="U.S. Army First Sergeant and former special operations JTAC. Case studies in a standalone counter-UAS reporting engine with ATAK integration (Terminal Link), a TRL 2 counter-drone net concept (SNARE), and AI agent safety (Terminal Guard).">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Nick Sulewsky | Defense Tech Portfolio">
 <meta property="og:description" content="Army First Sergeant and former special operations JTAC turning field problems into tested, working tools.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nsulewsky1.github.io/">
-<meta property="og:image" content="https://nsulewsky1.github.io/headshot.jpg">
-<meta property="og:image:alt" content="Nick Sulewsky">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://nsulewsky1.github.io/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Nick Sulewsky, Defense Tech Portfolio: I turn field problems into tested, working tools.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nick Sulewsky | Defense Tech Portfolio">
+<meta name="twitter:description" content="Army First Sergeant and former special operations JTAC turning field problems into tested, working tools.">
+<meta name="twitter:image" content="https://nsulewsky1.github.io/og-card.png">
+<meta name="twitter:image:alt" content="Nick Sulewsky, Defense Tech Portfolio: I turn field problems into tested, working tools.">
 <link rel="canonical" href="https://nsulewsky1.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,7 +36,6 @@
   --deep:#0a2b22;
   --lime:#d8f0c2;
   --red:#e0352b;
-  --amber:#ffc46b;
   --acc:light-dark(#17694f,#7cc4a3);
   --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
 }
@@ -69,67 +76,13 @@ button{font:600 15px/1.2 Inter,sans-serif;min-height:44px;cursor:pointer}
 .sim-banner{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 14px;font-size:14px;color:var(--lime)}
 .sim-pill{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--lime);color:var(--g);font:700 12px/1.2 var(--mono);letter-spacing:.05em;text-transform:uppercase}
 .proof-card{background:#0b1713;border:1px solid rgba(216,240,194,.26);border-radius:14px;padding:16px;box-shadow:0 22px 44px rgba(0,0,0,.42)}
-.proof-video{width:100%;aspect-ratio:16/9;display:block;border-radius:9px;background:#050a08;border:1px solid rgba(255,255,255,.1);max-height:540px}
+.proof-video{width:100%;aspect-ratio:16/9;display:block;border-radius:9px;background:#050a08;border:1px solid rgba(255,255,255,.1)}
 .proof-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .proof-chips span{font:600 12px/1.2 var(--mono);color:#d8f0c2;background:rgba(216,240,194,.1);border:1px solid rgba(216,240,194,.24);padding:5px 10px;border-radius:6px}
-.stage{display:grid;grid-template-columns:196px 242px minmax(52px,84px) minmax(0,1fr);gap:0 18px;align-items:center}
-.dev-col{display:grid;gap:14px;justify-items:start;align-content:center}
-#use{width:152px;height:152px;border-radius:50%;border:0;background:radial-gradient(circle at 38% 30%,#f3685f,#d92c22 62%,#b3211a);color:#fff;font-size:17px;font-weight:700;padding:12px;box-shadow:0 0 0 9px #0a2b22,0 0 0 11px rgba(216,240,194,.35),0 16px 26px rgba(0,0,0,.35);margin:10px 0 6px 10px;transition:transform .12s,filter .15s}
-#use:active{transform:scale(.96)}
-#use:disabled{filter:grayscale(.75) brightness(.75);cursor:default}
-.dev-ctl{display:grid;gap:10px;justify-items:start}
-#rf{display:flex;align-items:center;gap:10px;background:none;border:0;color:#fff;padding:0;font-size:15px}
-#rf i{width:48px;height:26px;border-radius:13px;background:#1f8a5f;position:relative;flex:none;transition:background .2s}
-#rf i::after{content:"";position:absolute;width:20px;height:20px;top:3px;left:25px;border-radius:50%;background:#fff;transition:left .2s}
-#rf[aria-checked=false] i{background:#8b6423}
-#rf[aria-checked=false] i::after{left:3px}
-#again{background:none;border:0;color:var(--lime);text-decoration:underline;text-underline-offset:3px;padding:0;font-size:14px;min-height:36px}
-
-/* Realistic ATAK-CIV Android Phone */
-.phone{background:#121715;border-radius:28px;padding:9px;box-shadow:0 20px 38px rgba(0,0,0,.45),inset 0 0 0 2px #3b4b43;position:relative}
-.scr{background:#0b110e;border-radius:20px;overflow:hidden;color:#e6eee8;font-size:12px;line-height:1.3}
-.atak-hud{background:#090e0c;border-bottom:1px solid #24362d;padding:7px 10px;display:flex;align-items:center;justify-content:space-between;gap:6px;font:600 10.5px/1 var(--mono);color:#d8e6de}
-.atak-hud .app{color:#fff;letter-spacing:.03em}
-.atak-badges{display:flex;align-items:center;gap:5px}
-.pill-tl{background:#194d3a;color:#9ff0c4;padding:2px 5px;border-radius:3px;font-size:9.5px}
-.pill-rf{padding:2px 5px;border-radius:3px;font-size:9.5px;background:#175c3e;color:#9ff0c4}
-.pill-rf.off{background:#6e4710;color:#ffd384}
-.atak-map{position:relative;height:146px;background:#1b2620;overflow:hidden}
-.atak-map canvas,.atak-map svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.atak-toast{position:absolute;left:8px;right:8px;bottom:8px;background:rgba(9,16,13,.9);border:1px solid #2e4b3d;border-radius:6px;padding:5px 8px;font:600 10.5px/1.25 var(--mono);color:#9ff0c4;opacity:0;transform:translateY(6px);transition:opacity .2s,transform .2s;pointer-events:none}
-.atak-toast.show{opacity:1;transform:translateY(0)}
-.atak-toast.held{border-color:#8f621b;color:#ffd384}
-.tl-head{display:flex;justify-content:space-between;align-items:center;padding:6px 10px;background:#101a16;border-top:1px solid #24362d;border-bottom:1px solid #1e2e26;font:600 10px/1 var(--mono);color:#9bb3a6;letter-spacing:.04em}
-.tl-head .safe{color:#8fd8b4}
-#log{list-style:none;margin:0;padding:4px 10px 8px;height:126px;background:#0c1411;font-family:var(--mono);font-size:11px}
-#log li{display:flex;justify-content:space-between;gap:6px;padding:5px 0;border-bottom:1px solid #1b2b23}
-#log b{font-weight:600;color:#e6eee8}
-.sent{color:#8fd8b4}
-.held{color:#ffc46b}
-
-/* Network Link */
-.link{height:120px;position:relative}
-.link svg{width:100%;height:100%;overflow:visible}
-.link p{position:absolute;left:50%;top:76%;transform:translateX(-50%);font:600 11px/1.25 var(--mono);text-align:center;width:max-content;max-width:110px;color:var(--lime)}
-.link p.off{color:var(--amber)}
-
-/* Realistic WinTAK Desktop */
-.lap{filter:drop-shadow(0 18px 26px rgba(0,0,0,.42))}
-.lid{background:#121715;border-radius:12px 12px 0 0;padding:9px 9px 10px;box-shadow:inset 0 0 0 2px #3b4b43}
-.wt-title{background:#0b110e;border-bottom:1px solid #24362d;border-radius:5px 5px 0 0;padding:7px 10px;display:flex;align-items:center;justify-content:space-between;gap:8px;font:600 11.5px/1 var(--mono);color:#fff}
-.wt-left{display:flex;align-items:center;gap:8px}
-.wt-dot{width:8px;height:8px;border-radius:50%;background:#38d399;display:inline-block}
-.wt-sub{font-size:10px;color:#9bb3a6;font-weight:500}
-.wt-bar{background:#121c18;border-bottom:1px solid #22332a;padding:5px 10px;display:flex;justify-content:space-between;align-items:center;gap:8px;font:500 10.5px/1 var(--mono);color:#9bb3a6;white-space:nowrap}
-.map{position:relative;aspect-ratio:16/10;overflow:hidden;background:#1a241f}
-.map canvas,.map svg{position:absolute;inset:0;width:100%;height:100%}
-.cot-card{background:#0b110e;border-top:1px solid #24362d;border-radius:0 0 5px 5px;padding:7px 10px;font:500 11px/1.35 var(--mono);color:#d7e5dd}
-.cot-card strong{color:#ff847d;font-weight:600}
-.base{height:13px;margin:0 -14px;background:linear-gradient(#8d9992,#56625b);border-radius:2px 2px 12px 12px}
-.say{margin-top:20px;font-weight:600;color:#fff;font-size:18px;min-height:1.6em;max-width:none}
-.note{font-size:14px;margin-top:6px;max-width:74em;opacity:.92}
-@keyframes drop{from{transform:translateY(-28px);opacity:0}}
-.mk>g{animation:drop .35s ease-out}
+.proof-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;list-style:none;margin:14px 0 0;padding:14px 0 0;border-top:1px solid rgba(216,240,194,.18)}
+.proof-steps li{font-size:13.5px;line-height:1.4;color:#d6e4dc}
+.proof-steps b{display:block;font:600 12px/1.2 var(--mono);color:var(--lime);margin-bottom:3px}
+.note{font-size:14px;margin-top:10px;max-width:74em;opacity:.92}
 
 /* Facts band */
 .facts{background:var(--lime);color:#0f3d30;padding-block:clamp(28px,3.5vw,44px)}
@@ -203,17 +156,8 @@ details li{margin:0 0 8px}
 .foot small{display:block;margin-top:32px;font-size:14px;max-width:62em}
 
 /* Responsive */
-@media(max-width:1120px){
-  .stage{grid-template-columns:238px 54px minmax(0,1fr);gap:20px 14px}
-  .dev-col{grid-column:1/-1;grid-template-columns:auto auto;align-items:center;justify-content:start;gap:14px 28px}
-  #use{width:116px;height:116px;font-size:15px}
-  .dev-ctl{grid-auto-flow:column;align-items:center;gap:12px 24px}
-  .link p{display:none}
-}
-@media(max-width:900px){
-  .wt-sub{display:none}
-}
 @media(max-width:860px){
+  .proof-steps{grid-template-columns:repeat(2,minmax(0,1fr))}
   .facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}
   .two,.tg{grid-template-columns:minmax(0,1fr)}
   .path{grid-template-columns:minmax(0,1fr);border-left:5px solid var(--acc);margin-left:8px}
@@ -228,19 +172,8 @@ details li{margin:0 0 8px}
 @media(max-width:640px){
   .intro{grid-template-columns:minmax(0,1fr)}
   .photo{order:-1;width:104px}
-  .stage{grid-template-columns:minmax(0,1fr);gap:14px}
-  .dev-col{grid-template-columns:auto 1fr;gap:8px 22px}
-  .dev-ctl{grid-auto-flow:row;gap:8px}
-  .phone{border-radius:20px}
-  .scr{border-radius:12px}
-  .atak-map{height:122px}
-  #log{height:120px}
-  .map .tag{transform:scale(1.2)}
-  .mk:not(:nth-last-child(2)) .tag{display:none}
-  .link{height:40px}
-  .link svg{transform:rotate(90deg);width:40px;height:40px;margin:0 auto;display:block}
-  .wt-sub{display:none}
-  .base{margin:0 -6px}
+  .proof-card{padding:12px}
+  .proof-steps{grid-template-columns:minmax(0,1fr);gap:8px}
   .nav nav{gap:0 16px}
   .nav a{font-size:15px}
 }
@@ -255,21 +188,21 @@ details li{margin:0 0 8px}
 <header class="band hero" id="top">
   <canvas id="relief" aria-hidden="true"></canvas>
   <div class="wrap">
-    <div class="nav"><b>Nick Sulewsky</b><nav><a href="#terminal-link">Terminal Link</a><a href="#snare">SNARE</a><a href="#exploring">Exploring</a><a href="#resume">Experience</a><a href="#contact">Contact</a></nav></div>
+    <div class="nav"><b>Nick Sulewsky</b><nav><a href="#terminal-link">Terminal Link</a><a href="#snare">SNARE</a><a href="#exploring">Exploring</a><a href="#resume">Experience</a><a id="nav-contact" href="#contact">Contact</a></nav></div>
     <div class="intro">
       <div>
         <h1>I turn field problems into tested, working tools.</h1>
         <p class="lede">Army First Sergeant and former special operations JTAC with 15+ years of operational leadership. I translate field experience into technical requirements, working prototypes and tested solutions. Pursuing mission management, product and technical program roles in defense technology.</p>
-        <div class="act"><a class="pri" href="Nicholas_Sulewsky_Resume.pdf?v=20261222" target="_blank" rel="noopener">Get my resume</a><a href="#contact">Contact me</a><span>Active TS/SCI. Remote, hybrid or on-site.</span></div>
+        <div class="act"><a class="pri" id="cta-resume" href="Nicholas_Sulewsky_Resume.pdf?v=20261225" target="_blank" rel="noopener noreferrer">Get my resume</a><a id="cta-contact" href="#contact">Contact me</a><span>Active TS/SCI. Remote, hybrid or on-site.</span></div>
       </div>
       <img class="photo" src="headshot.jpg" width="172" height="172" alt="Nick Sulewsky">
     </div>
 
-    <div class="sim-banner"><span class="sim-pill">Technical Demonstration · v1.9.3</span><span>Sanitized 25-second excerpt from a December 2026 exercise on Android + official TAK Server 5.9 (mTLS) + WinTAK 5.8</span></div>
+    <div class="sim-banner"><span class="sim-pill">Technical Demonstration &middot; v1.9.3</span><span>Sanitized 25-second excerpt from a December 2026 exercise on Android + official TAK Server 5.9 (mTLS) + WinTAK 5.8</span></div>
     <div class="proof-card">
-      <video class="proof-video" controls playsinline muted preload="metadata" aria-label="Sanitized 25-second Terminal Link v1.9.3 lab exercise excerpt showing report submission, after-contact SALUTE selection, offline RF-OFF hold and resume, and WinTAK remarks readout.">
+      <video id="demo-video" class="proof-video" controls playsinline muted preload="metadata" poster="Terminal_Link_Exercise_Poster.jpg" aria-label="Sanitized 25-second Terminal Link v1.9.3 lab exercise excerpt showing report submission, after-contact SALUTE selection, offline RF-OFF hold and resume, and WinTAK remarks readout.">
         <source src="Terminal_Link_Exercise_Excerpt.mp4" type="video/mp4">
-        Your browser does not support embedded video. <a href="Terminal_Link_Exercise_Excerpt.mp4">Download the 25-second lab excerpt (MP4)</a>.
+        Your browser does not support embedded video. <a id="link-video-dl" href="Terminal_Link_Exercise_Excerpt.mp4">Download the 25-second lab excerpt (MP4)</a>.
       </video>
       <div class="proof-chips">
         <span>Standalone Android/ATAK-free Java core</span>
@@ -277,8 +210,15 @@ details li{margin:0 0 8px}
         <span>Official TAK Server 5.9 (mTLS) &rarr; WinTAK 5.8</span>
         <span>SHA-256 JSONL export</span>
       </div>
+      <ol class="proof-steps" aria-label="Sequence shown in the 25-second demonstration clip">
+        <li><b>01 / Log event</b>Standalone reporting engine submits an engagement report through the Android ATAK transport.</li>
+        <li><b>02 / Add SALUTE</b>Operator records result (Defeated) and drone type (FPV) in two taps after contact.</li>
+        <li><b>03 / Read in WinTAK</b>Unmodified WinTAK 5.8 displays operator-attributed remarks with no sensor-confirmation claim.</li>
+        <li><b>04 / Hold locally</b>RF OFF pauses Terminal Link transmission and queues new reports on device while phone and ATAK stay active.</li>
+        <li><b>05 / Resume</b>Re-enabling transmission submits the queued engagement and SALUTE update.</li>
+      </ol>
     </div>
-    <p class="note">Sanitized excerpt (maps, coordinates, and callsigns omitted) from a private, off-duty founder lab exercise in December 2026. Shows the real Terminal Link v1.9.3 Android UI submitting an exercise engagement, capturing a 2-tap after-contact SALUTE update, holding locally under RF OFF, resuming submission, and displaying the remarks in unmodified WinTAK 5.8. TASG work is off duty and in a private capacity; it does not represent, and is not endorsed by, the U.S. Army or DoD.</p>
+    <p class="note">Sanitized excerpt (maps, coordinates, and callsigns omitted) from a private, off-duty founder lab exercise in December 2026. Recorded using the Android ATAK integration build (hence the on-screen "plugin" label during RF OFF) running on Terminal Link's standalone, Android/ATAK-free Java reporting engine. TASG work is off duty and in a private capacity; it does not represent, and is not endorsed by, the U.S. Army or DoD.</p>
   </div>
 </header>
 
@@ -287,14 +227,14 @@ details li{margin:0 0 8px}
   <div><dt>15+</dt><dd>years in joint fires, including controlling live close air support</dd></div>
   <div><dt>$40M+</dt><dd>in equipment closed out with zero losses</dd></div>
   <div><dt>85</dt><dd>cadre led, supporting capacity for 960 new officers a year</dd></div>
-  <div><dt>~120</dt><dd>officers and NCOs taught to use generative AI at work</dd></div>
+  <div><dt>~120</dt><dd>officers and NCOs trained to apply generative AI to planning and admin workflows</dd></div>
 </dl></div></section>
 
 <section class="band" id="terminal-link"><div class="wrap">
   <h2>Terminal Link reports a drone defense the moment it happens</h2>
   <div class="two">
     <div>
-      <p>When a soldier uses a handheld counter-drone device, nothing reaches the tactical map unless someone stops to type a report. Nobody in contact stops to type. Terminal Link is a report-only TAK engagement-reporting prototype, built on a standalone Android/ATAK-free Java core kept separate from the TAK SDK, that sends the report for them. A buyer can build, sign and port it for ATAK-MIL under its own TAK SDK license.</p>
+      <p>When a soldier uses a handheld counter-drone device, nothing reaches the tactical map unless someone stops to type a report. Nobody in contact stops to type. Terminal Link is a standalone, report-only counter-UAS reporting engine with ATAK integration. Its Android/ATAK-free Java core stays separate from the TAK SDK, so a buyer can build, sign and port the integration for ATAK-MIL under its own TAK SDK license.</p>
       <p>I owned it from start to finish: the requirements, the safety limits, the verification and the handoff package. I directed AI coding tools through 40+ release candidates to v1.9.3 and ran key builds on my own Android phone.</p>
     </div>
     <ul>
@@ -310,12 +250,12 @@ details li{margin:0 0 8px}
     <li>December 2026<b>TAK Server 5.9 + export</b>Ran v1.9.3 over mTLS through official TAK Server 5.9 to WinTAK 5.8 and verified SHA-256 JSONL corpus export on Android 17.</li>
     <li>Now<b>Frozen for evaluation</b>Complete v1.9.3 source, SBOM, manifests and documentation ready for independent buyer review.</li>
   </ol>
-  <p class="stat"><b>Where it stands:</b> working developer-lab prototype (v1.9.3), demonstrated on ATAK-CIV 5.8 through official TAK Server 5.9 to WinTAK 5.8. Physical BLE hardware, ATAK-MIL signing, and independent third-party evaluation remain open.</p>
+  <p class="stat"><b>Where it stands:</b> working developer-lab prototype (v1.9.3) built on a standalone Java reporting core with ATAK integration, demonstrated on ATAK-CIV 5.8 through official TAK Server 5.9 to WinTAK 5.8. Physical BLE hardware, ATAK-MIL signing, and independent third-party evaluation remain open.</p>
   <details><summary>More on how I built and tested it</summary><ul>
     <li>Planted faults in the safety-critical code on purpose, to prove the tests would catch them.</li>
     <li>Kept an evidence package engineers can audit: test logs, static checks, known limitations and a software bill of materials.</li>
     <li>Labeled every claim as either executed or only declared.</li>
-    <li>Kept the package separate from the TAK SDK, with build steps so another organization can rebuild it and submit it for TAK Product Center signing.</li>
+    <li>Kept the standalone reporting engine separate from the TAK SDK, with build steps so another organization can rebuild the ATAK integration and submit it for TAK Product Center signing.</li>
   </ul></details>
 </div></section>
 
@@ -338,7 +278,7 @@ details li{margin:0 0 8px}
     <div>
       <p>An AI agent can keep software running at a remote site. But if that site loses its connection, the agent keeps every permission it had, with nobody watching.</p>
       <p>I'm testing a simple rule: the longer the agent goes without hearing from a person, the less it may do. Getting the network back isn't enough. A person has to sign back in.</p>
-      <p>The rule engine is <a href="https://github.com/nsulewsky1/terminal-guard" target="_blank" rel="noopener">Terminal Guard</a>, my open-source Rust library. The next step is trying it on a disconnected Kubernetes server.</p>
+      <p>The rule engine is <a id="link-tg-repo" href="https://github.com/nsulewsky1/terminal-guard" target="_blank" rel="noopener noreferrer">Terminal Guard</a>, my open-source Rust library. The next step is trying it on a disconnected Kubernetes server.</p>
     </div>
     <div class="box">
       <label for="gap">Time since a person last checked in: <span id="tm"></span></label>
@@ -365,36 +305,44 @@ details li{margin:0 0 8px}
 
 <footer class="band foot" id="contact"><div class="wrap">
   <h2>Have a field problem that needs an owner?</h2>
-  <p>Email <a href="mailto:nick@tasgdefense.com">nick@tasgdefense.com</a>, or find me on <a href="https://linkedin.com/in/nsulewsky" target="_blank" rel="noopener">LinkedIn</a> and <a href="https://github.com/nsulewsky1" target="_blank" rel="noopener">GitHub</a>.</p>
+  <p>Email <a id="link-email" href="mailto:nsulewsky@gmail.com">nsulewsky@gmail.com</a>, or find me on <a id="link-linkedin" href="https://linkedin.com/in/nsulewsky" target="_blank" rel="noopener noreferrer">LinkedIn</a> and <a id="link-github" href="https://github.com/nsulewsky1" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
   <small>All Terminal Applied Solutions Group, LLC (TASG) work is done off duty, in a private capacity, and separate from my U.S. Army duties. Views and projects here are my own and are not endorsed by the U.S. Army or Department of Defense.</small>
 </div></footer>
 
 <script>
 {
-const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=i=>document.getElementById(i);
+const track=(path,title)=>{
+  try{
+    if(window.goatcounter&&typeof window.goatcounter.count==='function'){
+      window.goatcounter.count({path,title,event:true});
+    }
+  }catch(_){}
+};
 
 /* Procedural terrain map (fictional hills, zero real coordinates) */
 const hills=[[.18,.22,.16,.9],[.34,.62,.2,.75],[.62,.2,.2,1],[.86,.55,.17,.95],[.55,.84,.17,.6],[.05,.8,.18,.7],[.98,.08,.16,.6]];
 const height=(x,y)=>{let h=.12;for(const [a,b,s,k] of hills)h+=k*Math.exp(-(((x-a)*1.6)**2+(y-b)**2)/(2*s*s));return h+.05*Math.sin(x*17+y*9)+.035*Math.sin(y*23-x*11)+.015*Math.sin(x*51)*Math.sin(y*43)};
-const terrain=(cv,x0,y0,x1,y1,mode)=>{
+const terrain=(cv,x0,y0,x1,y1)=>{
   const W=cv.width,H=cv.height,c=cv.getContext('2d'),im=c.createImageData(W,H),d=im.data,v=new Float32Array((W+1)*(H+1));
   for(let j=0;j<=H;j++)for(let i=0;i<=W;i++)v[j*(W+1)+i]=height(x0+(x1-x0)*i/W,y0+(y1-y0)*j/H);
-  const lo=[92,112,78],hi=[182,174,132];
   for(let j=0;j<H;j++)for(let i=0;i<W;i++){
-    const a=v[j*(W+1)+i],r=v[j*(W+1)+i+1],b=v[(j+1)*(W+1)+i],p=(j*W+i)*4,t=Math.min(1,Math.max(0,a/1.15));
+    const a=v[j*(W+1)+i],r=v[j*(W+1)+i+1],b=v[(j+1)*(W+1)+i],p=(j*W+i)*4;
     const n=16,q=Math.floor(a*n),edge=q!==Math.floor(r*n)||q!==Math.floor(b*n),major=edge&&Math.max(q,Math.floor(r*n),Math.floor(b*n))%4===0;
-    if(mode){d[p]=216;d[p+1]=240;d[p+2]=194;d[p+3]=edge?(major?70:36):0;continue}
-    const sh=Math.max(.6,Math.min(1.3,1+((r-a)*W/(x1-x0)+(b-a)*H/(y1-y0))*.075)),k=major?.66:edge?.83:1;
-    for(let z=0;z<3;z++)d[p+z]=(lo[z]+(hi[z]-lo[z])*t)*sh*k;d[p+3]=255}
-  c.putImageData(im,0,0)};
+    d[p]=216;d[p+1]=240;d[p+2]=194;d[p+3]=edge?(major?70:36):0;
+  }
+  c.putImageData(im,0,0);
+};
 const rel=$('relief');
-const paintRelief=()=>{const w=rel.clientWidth,h=rel.clientHeight;if(!w||!h)return;rel.width=w;rel.height=h;terrain(rel,-.1,-.1,-.1+w/900,-.1+h/900,1)};
+const paintRelief=()=>{const w=rel.clientWidth,h=rel.clientHeight;if(!w||!h)return;rel.width=w;rel.height=h;terrain(rel,-.1,-.1,-.1+w/900,-.1+h/900)};
 paintRelief();
 new ResizeObserver(paintRelief).observe(rel);
 
 /* Terminal Guard example: thresholds match the library's example policy (10 min, 1 h, 4 h) */
 const acts=[['Read the logs','allow','allow','allow','deny'],['Restart a failed service','allow','allow','ask','deny'],['Install an update','ask','ask','deny','deny'],['Delete data','ask','deny','deny','deny']];
 const word={allow:'Allowed',ask:'Ask a person',deny:'Blocked'},pts=[0,10,60,240,480];
+let tgLaunched=false;
+const markTgLaunch=()=>{if(!tgLaunched){tgLaunched=true;track('project/terminal-guard-demo-launch','Terminal Guard demo launch')}};
 const guard=msg=>{
   const g=+$('gap').value,k=Math.min(3,Math.floor(g/25)),m=Math.round(pts[k]+(pts[k+1]-pts[k])*(g-k*25)/25),h=Math.floor(m/60),t=(h?h+' h ':'')+(m%60||!h?m%60+' min':'');
   $('tm').textContent=t;
@@ -403,22 +351,75 @@ const guard=msg=>{
   $('acts').innerHTML=acts.map(a=>`<li><span>${a[0]}</span><b class="${a[k+1]}">${word[a[k+1]]}</b></li>`).join('');
   $('tsay').textContent=msg||['A person is in the loop. Routine work runs, and risky work still needs a yes.','Contact is getting old. Deleting data is now off the table.','Nobody has checked in for over an hour. The agent can look, but it has to ask before acting.','Four hours of silence. Everything stops until a person signs in.'][k];
 };
-$('gap').oninput=()=>guard();
-$('sign').onclick=()=>{$('gap').value=0;guard('Signed check-in accepted. Permissions are restored.')};
-$('net').onclick=()=>guard(+$('gap').value<25?'Nothing changes. A person checked in recently.':'The network is back, but nothing is restored. Only a signed check-in from a person counts.');
+$('gap').oninput=()=>{markTgLaunch();guard()};
+$('sign').onclick=()=>{markTgLaunch();track('project/terminal-guard-sign-in','Terminal Guard demo: Person signs in');$('gap').value=0;guard('Signed check-in accepted. Permissions are restored.')};
+$('net').onclick=()=>{markTgLaunch();track('project/terminal-guard-net-only','Terminal Guard demo: Network only');guard(+$('gap').value<25?'Nothing changes. A person checked in recently.':'The network is back, but nothing is restored. Only a signed check-in from a person counts.')};
 guard();
 
 /* Experience */
 const jobs=[
 ['Jul 2026 to present','Founder','Terminal Applied Solutions Group, LLC (TASG), off duty','Own product vision, requirements and testing for the projects above. Set up the company and prepared technical evaluation packages for licensing and technology transfer.'],
-['Apr 2026 to present','First Sergeant, senior operations manager','Officer Training Battery, 1st Battalion, 30th Field Artillery, Fort Sill','Run daily operations for 85 cadre across eight overlapping officer courses. Taught about 120 instructors, officers and NCOs to use generative AI. Helped draft FY28 course-scheduling options for the Field Artillery Proponent Office.'],
-['Mar 2025 to Mar 2026','Senior fire support NCO and battalion JTAC program manager','1st Battalion, 3rd Special Forces Group (Airborne), Fort Bragg','Kept every controller qualified and passed a U.S. Special Operations Command records review with zero deficiencies. Planned and ran five live close air support events in four states. Built a virtual training scenario the Group adopted as its standard.'],
-['Mar 2022 to Mar 2025','Military advisor, then First Sergeant','1st Security Force Assistance Brigade, Fort Benning','Led a 30-person team that trained 200+ Ecuadorian and Honduran military leaders. As First Sergeant for the final seven months, closed out $40M+ in equipment with zero losses.'],
-['Feb 2019 to Oct 2020','Military advisor','3rd Security Force Assistance Brigade, Erbil, Iraq','Advised Kurdish Peshmerga and Iraqi Army partners during operations against ISIS remnants.'],
-['May 2011 to Feb 2019; Nov 2020 to Jan 2022','Fire support NCO','25th Infantry Division and other units','Fire support and targeting roles, including a combat deployment to Afghanistan. Instructor at the 25th Infantry Division Lightning Academy.']];
+['Apr 2026 to present','First Sergeant, senior operations manager','Officer Training Battery, 1st Battalion, 30th Field Artillery, Fort Sill','Run daily operations for 85 cadre across eight overlapping officer courses. Trained ~120 officers and NCOs to apply generative AI tools to operational planning and administrative workflows. Contributed FY28 course-scheduling options for the Field Artillery Proponent Office.'],
+['Mar 2025 to Mar 2026','Senior fire support NCO and battalion JTAC program manager','HSC, 1st Battalion, 3rd Special Forces Group (Airborne), Fort Bragg','Kept every controller qualified and passed a U.S. Special Operations Command records review with zero deficiencies. Planned and ran five live close air support events in four states. Built a virtual training scenario the Group adopted as its standard.'],
+['Aug 2024 to Mar 2025','First Sergeant','Charlie Troop, 3rd Squadron, 1st Security Force Assistance Brigade (SFAB), Fort Benning','Served as First Sergeant for a 30+ soldier advisor troop. Closed out $40M+ in military equipment during unit deactivation with zero losses and co-authored revised tactical SOPs adopted across the brigade.'],
+['Mar 2022 to Aug 2024','Military advisor (Latin America)','HHT, 3rd Squadron, 1st Security Force Assistance Brigade (SFAB), Fort Benning','Led a 30-person advisory team that trained 200+ Ecuadorian and Honduran military leaders on joint fires and maneuver planning, contributing to Ecuador\'s urban warfare doctrine. Authored updated Fires Advisor doctrine approved by the SFAC Commanding General and published in the SFAC TACSOP.'],
+['Feb 2019 to Oct 2020','Military advisor (Iraq)','A Company, 1st Battalion, 3rd Security Force Assistance Brigade (SFAB), Erbil, Iraq and Fort Hood','Advised Kurdish Peshmerga and Iraqi Army 14th Division Rangers in the Makhmur mountain region on tactical clearance operations against ISIS remnants and indirect-fire integration.'],
+['May 2011 to Feb 2019; Nov 2020 to Jan 2022','Fire support NCO','101st Airborne, 25th Infantry, and 10th Mountain Divisions','Executed fire support, targeting, and Joint Fires Observer duties across three divisions, including a combat deployment to Kunar Province, Afghanistan with the 101st Airborne Division. Served as instructor and course writer at the 25th Infantry Division Lightning Academy.']];
 $('jobs').innerHTML=jobs.map(j=>`<div class="job"><time>${j[0]}</time><div><h3>${j[1]}</h3><small>${j[2]}</small><p>${j[3]}</p></div></div>`).join('');
+
+/* GoatCounter event tracking (differentiating recruiting intent, project engagement, and outbound clicks) */
+const bindClick=(id,path,title)=>{const el=$(id);if(el)el.addEventListener('click',()=>track(path,title))};
+bindClick('cta-resume','intent/resume-download','Resume download');
+bindClick('cta-contact','intent/contact-cta','Contact CTA');
+bindClick('nav-contact','intent/contact-cta','Contact CTA (nav)');
+bindClick('link-email','intent/personal-email','Personal email click');
+bindClick('link-linkedin','intent/linkedin-click','LinkedIn click');
+bindClick('link-tg-repo','outbound/github-terminal-guard','GitHub repo: Terminal Guard');
+bindClick('link-github','outbound/github-profile','GitHub profile');
+bindClick('link-video-dl','video/terminal-link-download','Terminal Link video download');
+
+const vid=$('demo-video');
+if(vid){
+  const seen=new Set(),buckets=new Set(),STEP=0.25;
+  let lastT=null;
+  const once=(key,path,title)=>{if(!seen.has(key)){seen.add(key);track(path,title)}};
+  const checkMilestones=()=>{
+    if(!vid.duration||!isFinite(vid.duration)||vid.duration<=0)return;
+    const total=Math.max(1,Math.ceil(vid.duration/STEP));
+    const pct=(buckets.size/total)*100;
+    if(pct>=25)once('25','video/terminal-link-25','Terminal Link video 25%');
+    if(pct>=50)once('50','video/terminal-link-50','Terminal Link video 50%');
+    if(pct>=75)once('75','video/terminal-link-75','Terminal Link video 75%');
+    if(pct>=90)once('complete','video/terminal-link-complete','Terminal Link video complete (100%)');
+  };
+  vid.addEventListener('play',()=>{
+    lastT=vid.currentTime;
+    once('start','video/terminal-link-start','Terminal Link video start');
+  });
+  vid.addEventListener('seeking',()=>{lastT=null});
+  vid.addEventListener('seeked',()=>{lastT=vid.paused?null:vid.currentTime});
+  vid.addEventListener('pause',()=>{lastT=null});
+  vid.addEventListener('timeupdate',()=>{
+    if(!vid.duration||!isFinite(vid.duration)||vid.paused||vid.seeking)return;
+    const now=vid.currentTime;
+    if(lastT!==null&&now>lastT&&now-lastT<=1.5){
+      const a=Math.floor(lastT/STEP),b=Math.floor(now/STEP);
+      for(let i=a;i<=b;i++)buckets.add(i);
+      checkMilestones();
+    }
+    lastT=now;
+  });
+  vid.addEventListener('ended',()=>{
+    if(lastT!==null&&vid.duration&&vid.duration>=lastT&&vid.duration-lastT<=1.5){
+      const a=Math.floor(lastT/STEP),b=Math.floor(vid.duration/STEP);
+      for(let i=a;i<=b;i++)buckets.add(i);
+    }
+    lastT=null;
+    checkMilestones();
+  });
+}
 }
 </script>
-<script data-goatcounter="https://tasgdefense.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://tasgdefense.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
